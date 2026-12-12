@@ -1,4 +1,13 @@
 {
   "version": 1,
-  "bodies": []
+  "bodies": [
+    {
+      "id": "default",
+      "name": "DSH-Core-Memory",
+      "description": "Primary persistent memory space for DSH: user-approved durable preferences, project context, decisions, and verified working notes.",
+      "active": true,
+      "createdAt": "2026-12-12T21:22:04.4179699Z",
+      "updatedAt": "2026-12-12T21:22:04.4179699Z"
+    }
+  ]
 }
