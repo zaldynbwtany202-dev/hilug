@@ -24,6 +24,25 @@
       "contentHash": "9e467823c195453594cd2616dfcb149ad8f6cab00f44711d634ff526a02ff000",
       "sizeBytes": 2807,
       "memoryBodyIds": []
+    },
+    {
+      "id": "084516a8-7859-40a1-876d-5505d286d2d6",
+      "title": "dsh-kimicode-swarm on DSH 0.2.2-rc.5: compatibility audit and swarm_batch tool contract",
+      "description": "Read-only audit of dsh-kimicode-swarm 0.2.4 against DSH 0.2.2-rc.5 (verdict COMPATIBLE) plus the exact swarm_batch registration, parameter schema, item shape, and /swarm activation gate, with file:line evidence and unverified gaps.",
+      "status": "active",
+      "filename": "dsh-kimicode-swarm-on-dsh-0-2-2-rc-5-compatibili-084516a8.md",
+      "relativePath": "documents/active/dsh-kimicode-swarm-on-dsh-0-2-2-rc-5-compatibili-084516a8.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-89690e2d-c27c-4b47-ac3b-2076dd70e7cf"
+      ],
+      "createdAt": "2026-12-13T00:43:34.072Z",
+      "updatedAt": "2026-12-13T00:43:34.072Z",
+      "lastAccessedAt": "2026-12-13T00:43:34.072Z",
+      "revision": 1,
+      "contentHash": "502c8173039401fe25d0730e8137ccaa52579e073cf8d168bbd22f6d3f0fabd6",
+      "sizeBytes": 6370,
+      "memoryBodyIds": []
     }
   ]
 }
