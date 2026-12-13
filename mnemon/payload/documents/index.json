@@ -43,6 +43,25 @@
       "contentHash": "502c8173039401fe25d0730e8137ccaa52579e073cf8d168bbd22f6d3f0fabd6",
       "sizeBytes": 6370,
       "memoryBodyIds": []
+    },
+    {
+      "id": "4914c8d5-5378-43e0-9ff6-714e4e182552",
+      "title": "VideoStudio MCP servers in DSH: JSON import procedure, tool counts, and verification quirks",
+      "description": "How the two VideoStudio MCP servers (openmontage-local, cozyclay-video-studio) were imported into DSH via mcp_connector_import_json, their exact stdio config, verified tool counts (5 / 27), and the connector-tool-call quirks hit while verifying.",
+      "status": "active",
+      "filename": "videostudio-mcp-servers-in-dsh-json-import-proce-4914c8d5.md",
+      "relativePath": "documents/active/videostudio-mcp-servers-in-dsh-json-import-proce-4914c8d5.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-e8479795-5a71-4482-b2a1-2b9fab322f97"
+      ],
+      "createdAt": "2026-12-13T18:16:44.331Z",
+      "updatedAt": "2026-12-13T18:16:44.331Z",
+      "lastAccessedAt": "2026-12-13T18:16:44.331Z",
+      "revision": 1,
+      "contentHash": "b03856ccf074509994a8be170a402a4e8fe54f9866e5ea1bbd7e0c6735b7f23d",
+      "sizeBytes": 4721,
+      "memoryBodyIds": []
     }
   ]
 }
