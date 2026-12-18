@@ -14,15 +14,15 @@
       }
     },
     {
-      "content": "عند أي طلب لتوليد الصوت استخدم دائمًا أداة videovoice maker عبر Gemini في وضع Task واتبع فورًا خطوات Verified fast runbook في gemini-voice/SKILL.md: Chrome الحقيقي بنافذته المرئية وبروفايل المستخدم الشخصي Default المسجّل بحسابه (لا ego ولا بروفايل آخر)، ثم تنزيل MP3 والتحقق بـ verify-audio.mjs (exit 0).",
+      "content": "عند أي طلب لتوليد الصوت استخدم دائمًا videovoice maker عبر Gemini مع اختيار وضع Task صراحةً دائمًا (لا Chat)، واتبع Verified fast runbook في gemini-voice/SKILL.md: Chrome الحقيقي بملف المستخدم الشخصي Default المسجّل بحسابه (لا ego ولا بروفايل آخر)؛ إن رفض الخدمة أنشئ جلسة جديدة وأعد المحاولة في Task؛ أرسل مرة واحدة، نزّل MP3، ثم verify-audio.mjs (exit 0).",
       "target": "memory",
       "importance": "critical",
       "created_at": "2026-12-18T16:41:31.357Z",
-      "updated_at": "2026-12-18T17:33:56.971Z",
+      "updated_at": "2026-12-18T19:04:49.773Z",
       "origin": {
         "machine": "b356192b-3716-4dd9-ac03-f5c2a3b9d475",
         "label": "DESKTOP-C1KJL8L",
-        "at": "2026-12-18T17:33:56.971Z"
+        "at": "2026-12-18T19:04:49.773Z"
       }
     }
   ]

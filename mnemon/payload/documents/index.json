@@ -38,7 +38,7 @@
       ],
       "createdAt": "2026-12-13T00:43:34.072Z",
       "updatedAt": "2026-12-13T00:43:34.072Z",
-      "lastAccessedAt": "2026-12-17T17:44:18.524Z",
+      "lastAccessedAt": "2026-12-18T19:07:28.473Z",
       "revision": 1,
       "contentHash": "502c8173039401fe25d0730e8137ccaa52579e073cf8d168bbd22f6d3f0fabd6",
       "sizeBytes": 6370,
@@ -57,10 +57,29 @@
       ],
       "createdAt": "2026-12-13T18:16:44.331Z",
       "updatedAt": "2026-12-13T18:16:44.331Z",
-      "lastAccessedAt": "2026-12-17T17:44:18.524Z",
+      "lastAccessedAt": "2026-12-18T19:07:28.473Z",
       "revision": 1,
       "contentHash": "b03856ccf074509994a8be170a402a4e8fe54f9866e5ea1bbd7e0c6735b7f23d",
       "sizeBytes": 4721,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "898f81e4-2747-48ba-90d3-43ba21be77e5",
+      "title": "Gemini voice generation: verified Task-mode operating procedure and second test evidence",
+      "description": "Verified Gemini voice workflow: explicit Task mode, real signed-in Chrome, fresh-session retry, single submission, MP3 download, and verification evidence.",
+      "status": "active",
+      "filename": "gemini-voice-generation-verified-task-mode-opera-898f81e4.md",
+      "relativePath": "documents/active/gemini-voice-generation-verified-task-mode-opera-898f81e4.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-556856cf-b144-484b-9f2e-7b0584992e9b"
+      ],
+      "createdAt": "2026-12-18T19:08:05.365Z",
+      "updatedAt": "2026-12-18T19:08:05.365Z",
+      "lastAccessedAt": "2026-12-18T19:08:05.365Z",
+      "revision": 1,
+      "contentHash": "868e669d527c1357f758233d50c3fcd4ffe9246bc3e2c09bba5f4db3d02bb049",
+      "sizeBytes": 4135,
       "memoryBodyIds": []
     }
   ]
