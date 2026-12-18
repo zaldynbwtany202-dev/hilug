@@ -76,10 +76,29 @@
       ],
       "createdAt": "2026-12-18T19:08:05.365Z",
       "updatedAt": "2026-12-18T19:08:05.365Z",
-      "lastAccessedAt": "2026-12-18T19:08:05.365Z",
+      "lastAccessedAt": "2026-12-18T20:43:06.229Z",
       "revision": 1,
       "contentHash": "868e669d527c1357f758233d50c3fcd4ffe9246bc3e2c09bba5f4db3d02bb049",
       "sizeBytes": 4135,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9845a979-4080-45a8-8f02-8652ac6fc19c",
+      "title": "Gemini voice duration retiming: 48.72 s to 40.08 s verified MP3",
+      "description": "Observed Gemini narration retiming technique to bring an overshooting audio take within target duration, with verified output metadata.",
+      "status": "active",
+      "filename": "gemini-voice-duration-retiming-48-72-s-to-40-08--9845a979.md",
+      "relativePath": "documents/active/gemini-voice-duration-retiming-48-72-s-to-40-08--9845a979.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-9322e882-4118-46d8-b4a4-9f212c0f453d"
+      ],
+      "createdAt": "2026-12-18T20:44:08.038Z",
+      "updatedAt": "2026-12-18T20:44:08.038Z",
+      "lastAccessedAt": "2026-12-18T20:44:08.038Z",
+      "revision": 1,
+      "contentHash": "e164775e648c05bf87707b9caeec36642aedc6c0f4f702ea1d66c8d68a9b15bc",
+      "sizeBytes": 2422,
       "memoryBodyIds": []
     }
   ]
