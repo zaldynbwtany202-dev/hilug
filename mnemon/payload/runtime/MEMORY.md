@@ -1,1 +1,1 @@
-عند أي طلب لتوليد الصوت استخدم دائمًا أداة videovoice maker عبر Gemini (وضع Task عند الحاجة) مع التحقق الإلزامي.
+عند أي طلب لتوليد الصوت استخدم دائمًا أداة videovoice maker عبر Gemini في وضع Task واتبع فورًا خطوات Verified fast runbook في gemini-voice/SKILL.md: Chrome الحقيقي بنافذته المرئية وبروفايل المستخدم الشخصي Default المسجّل بحسابه (لا ego ولا بروفايل آخر)، ثم تنزيل MP3 والتحقق بـ verify-audio.mjs (exit 0).
