@@ -76,7 +76,7 @@
       ],
       "createdAt": "2026-12-18T19:08:05.365Z",
       "updatedAt": "2026-12-18T19:08:05.365Z",
-      "lastAccessedAt": "2026-12-18T20:43:06.229Z",
+      "lastAccessedAt": "2026-12-18T22:46:15.319Z",
       "revision": 1,
       "contentHash": "868e669d527c1357f758233d50c3fcd4ffe9246bc3e2c09bba5f4db3d02bb049",
       "sizeBytes": 4135,
@@ -95,10 +95,29 @@
       ],
       "createdAt": "2026-12-18T20:44:08.038Z",
       "updatedAt": "2026-12-18T20:44:08.038Z",
-      "lastAccessedAt": "2026-12-18T20:44:08.038Z",
+      "lastAccessedAt": "2026-12-18T22:46:15.319Z",
       "revision": 1,
       "contentHash": "e164775e648c05bf87707b9caeec36642aedc6c0f4f702ea1d66c8d68a9b15bc",
       "sizeBytes": 2422,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "45ae670a-f9a4-467b-bedf-e5fa6a022406",
+      "title": "Gemini voice automation: gemini-voice-bot.mjs and live self-test evidence",
+      "description": "Reusable automation route for Gemini voiceovers: gemini-voice-bot.mjs CLI, observed signed-in workflow, live self-test evidence, and verification caveats.",
+      "status": "active",
+      "filename": "gemini-voice-automation-gemini-voice-bot-mjs-and-45ae670a.md",
+      "relativePath": "documents/active/gemini-voice-automation-gemini-voice-bot-mjs-and-45ae670a.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-7a89a487-d297-4147-ae59-24293d60b537"
+      ],
+      "createdAt": "2026-12-18T22:46:59.903Z",
+      "updatedAt": "2026-12-18T22:46:59.903Z",
+      "lastAccessedAt": "2026-12-18T22:46:59.903Z",
+      "revision": 1,
+      "contentHash": "d6c2249d82ec779985819398cef7d58b0ddfb698b03364e40b3208095a128827",
+      "sizeBytes": 4910,
       "memoryBodyIds": []
     }
   ]

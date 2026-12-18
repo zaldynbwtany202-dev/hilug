@@ -2,7 +2,7 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-18T21:15:13.045Z",
+  "exportedAt": "2026-12-18T23:15:23.201Z",
   "source": {
     "plugin": "dsh-mnemon",
     "pluginVersion": "0.5.71"
@@ -16,14 +16,14 @@
     {
       "component": "runtime",
       "files": 3,
-      "bytes": 1886,
-      "items": 2
+      "bytes": 2530,
+      "items": 3
     },
     {
       "component": "documents",
-      "files": 6,
-      "bytes": 25693,
-      "items": 5
+      "files": 7,
+      "bytes": 31577,
+      "items": 6
     },
     {
       "component": "memory-spaces",
@@ -36,7 +36,7 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-18T21:15:13.045Z",
+    "pushedAt": "2026-12-18T23:15:23.201Z",
     "machine": {
       "id": "b356192b-3716-4dd9-ac03-f5c2a3b9d475",
       "label": "DESKTOP-C1KJL8L",
