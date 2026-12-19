@@ -36,6 +36,18 @@
         "label": "DESKTOP-C1KJL8L",
         "at": "2026-12-18T22:44:56.704Z"
       }
+    },
+    {
+      "content": "أنجز طلب توليد الصوت كاملًا حتى التحقق خلال 60 ثانية كحد أقصى.",
+      "target": "memory",
+      "importance": "critical",
+      "created_at": "2026-12-19T07:04:49.398Z",
+      "updated_at": "2026-12-19T07:04:49.398Z",
+      "origin": {
+        "machine": "b356192b-3716-4dd9-ac03-f5c2a3b9d475",
+        "label": "DESKTOP-C1KJL8L",
+        "at": "2026-12-19T07:04:49.398Z"
+      }
     }
   ]
 }
