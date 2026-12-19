@@ -57,7 +57,7 @@
       ],
       "createdAt": "2026-12-13T18:16:44.331Z",
       "updatedAt": "2026-12-13T18:16:44.331Z",
-      "lastAccessedAt": "2026-12-18T19:07:28.473Z",
+      "lastAccessedAt": "2026-12-19T16:45:59.452Z",
       "revision": 1,
       "contentHash": "b03856ccf074509994a8be170a402a4e8fe54f9866e5ea1bbd7e0c6735b7f23d",
       "sizeBytes": 4721,
@@ -95,7 +95,7 @@
       ],
       "createdAt": "2026-12-18T20:44:08.038Z",
       "updatedAt": "2026-12-18T20:44:08.038Z",
-      "lastAccessedAt": "2026-12-18T22:46:15.319Z",
+      "lastAccessedAt": "2026-12-19T16:45:59.452Z",
       "revision": 1,
       "contentHash": "e164775e648c05bf87707b9caeec36642aedc6c0f4f702ea1d66c8d68a9b15bc",
       "sizeBytes": 2422,
@@ -114,10 +114,29 @@
       ],
       "createdAt": "2026-12-18T22:46:59.903Z",
       "updatedAt": "2026-12-18T22:46:59.903Z",
-      "lastAccessedAt": "2026-12-19T07:04:26.017Z",
+      "lastAccessedAt": "2026-12-19T16:45:59.452Z",
       "revision": 1,
       "contentHash": "d6c2249d82ec779985819398cef7d58b0ddfb698b03364e40b3208095a128827",
       "sizeBytes": 4910,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "72ac4b9e-9c9e-40b5-92f6-0b7d2f9c71ea",
+      "title": "VideoStudio local MP4 inspection: video_probe, video_index limits, and video_storyboard output",
+      "description": "Verified behavior of video_probe, video_index, and video_storyboard on a local VideoStudio MP4, with frame counts, compact-grid settings, and offline transcript caveats.",
+      "status": "active",
+      "filename": "videostudio-local-mp4-inspection-video-probe-vid-72ac4b9e.md",
+      "relativePath": "documents/active/videostudio-local-mp4-inspection-video-probe-vid-72ac4b9e.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-e3803205-6dfb-407f-be95-a9eccc944173"
+      ],
+      "createdAt": "2026-12-19T16:46:12.478Z",
+      "updatedAt": "2026-12-19T16:46:12.478Z",
+      "lastAccessedAt": "2026-12-19T16:46:12.478Z",
+      "revision": 1,
+      "contentHash": "cea0577641c8ed901d434497e1513602f88ce49ce088560fe2a14d541a0406a8",
+      "sizeBytes": 3268,
       "memoryBodyIds": []
     }
   ]

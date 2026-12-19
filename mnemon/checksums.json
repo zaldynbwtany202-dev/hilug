@@ -4,14 +4,15 @@
     "payload/runtime/memories.json": "66618b6cff7e19fe5d47e3fddb8ddf19f455aa19a3c34ebb99e6451945844005",
     "payload/runtime/USER.md": "2291f05a30f7d327906e78fb40e000ecdf59af4fe89cc4788d7b67fec52f4bad",
     "payload/runtime/MEMORY.md": "d2df039864885dc8b43068cf32e2b5d6e6bbe2d013b606311ac000f614968aff",
-    "payload/documents/index.json": "53cd4b33fc98ad3c476efffa2f3e01e3dbe245bbea90f93ce8243cbd1c089396",
+    "payload/documents/index.json": "4634de1611fc1e29f2a3ceb3c1030f4e1552ca42f2796f5285232897fcf72743",
     "payload/documents/active/arabic-rtl-bookstore-demo-static-storefront-buil-389e027f.md": "a34e0e3a0dc8af6a91e21e4c57211154c97394517381b3938d11a9e4962d3bb6",
     "payload/documents/active/dsh-kimicode-swarm-on-dsh-0-2-2-rc-5-compatibili-084516a8.md": "635b9dbc96670e39fafa43f3c88e195632a18ab2427af74ed577bc9c6a687832",
     "payload/documents/active/videostudio-mcp-servers-in-dsh-json-import-proce-4914c8d5.md": "4ebd9e42ed577c657e5e2666dad509955ecd6e64dbe9c488481ac7c17cf9018a",
     "payload/documents/active/gemini-voice-generation-verified-task-mode-opera-898f81e4.md": "4526757e827176c9b813fc5d80ad4421f9d478e2fcb1c28c216fc3c5a57479ae",
     "payload/documents/active/gemini-voice-duration-retiming-48-72-s-to-40-08--9845a979.md": "fa8549ff3e4484de271cefb46793edb4441a7b020128b167cd357fc499e2c014",
     "payload/documents/active/gemini-voice-automation-gemini-voice-bot-mjs-and-45ae670a.md": "30414a1afce8b211b75238db675401e6110341e383f0143b00e0818fb3e4f4d2",
-    "payload/data/.dsh-memory-bodies.json": "4ebc17d8387dc8f0bf42b13107b23c734ac5e2634fac4dbb4adbc0ff05591062",
-    "payload/data/default/mnemon.db": "37fb26c9e5e814daf3195bdd3fa79bf51871e555c7b3776dc982790df878156e"
+    "payload/documents/active/videostudio-local-mp4-inspection-video-probe-vid-72ac4b9e.md": "8c4bdfba421b6339a8ea54c8d40e47bc4310c0f96c9d3eaf82e3e535f4a1d443",
+    "payload/data/.dsh-memory-bodies.json": "c6837e9fa6db309b8b1a17ab6432a95d4955f0e25d435192892bd8088119b00e",
+    "payload/data/default/mnemon.db": "2055a000e242123a0c3e05abe891aa01dd439f23cf83935f21016d78af99c873"
   }
 }
