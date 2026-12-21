@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "66618b6cff7e19fe5d47e3fddb8ddf19f455aa19a3c34ebb99e6451945844005",
     "payload/runtime/USER.md": "2291f05a30f7d327906e78fb40e000ecdf59af4fe89cc4788d7b67fec52f4bad",
     "payload/runtime/MEMORY.md": "d2df039864885dc8b43068cf32e2b5d6e6bbe2d013b606311ac000f614968aff",
-    "payload/documents/index.json": "4634de1611fc1e29f2a3ceb3c1030f4e1552ca42f2796f5285232897fcf72743",
+    "payload/documents/index.json": "af8fcec7c9a85f79727509885c9e21dce9b30f5b55ae84af52559635416a5165",
     "payload/documents/active/arabic-rtl-bookstore-demo-static-storefront-buil-389e027f.md": "a34e0e3a0dc8af6a91e21e4c57211154c97394517381b3938d11a9e4962d3bb6",
     "payload/documents/active/dsh-kimicode-swarm-on-dsh-0-2-2-rc-5-compatibili-084516a8.md": "635b9dbc96670e39fafa43f3c88e195632a18ab2427af74ed577bc9c6a687832",
     "payload/documents/active/videostudio-mcp-servers-in-dsh-json-import-proce-4914c8d5.md": "4ebd9e42ed577c657e5e2666dad509955ecd6e64dbe9c488481ac7c17cf9018a",
@@ -12,6 +12,7 @@
     "payload/documents/active/gemini-voice-duration-retiming-48-72-s-to-40-08--9845a979.md": "fa8549ff3e4484de271cefb46793edb4441a7b020128b167cd357fc499e2c014",
     "payload/documents/active/gemini-voice-automation-gemini-voice-bot-mjs-and-45ae670a.md": "30414a1afce8b211b75238db675401e6110341e383f0143b00e0818fb3e4f4d2",
     "payload/documents/active/videostudio-local-mp4-inspection-video-probe-vid-72ac4b9e.md": "8c4bdfba421b6339a8ea54c8d40e47bc4310c0f96c9d3eaf82e3e535f4a1d443",
+    "payload/documents/active/30-second-arabic-youtube-dubbing-verified-voice--5cbc2ac9.md": "317a36deccbd2b55e86c8c0101dcf4c440c797c6b8d1d18913541101a9bc297e",
     "payload/data/.dsh-memory-bodies.json": "b9aea3eb2cdff3b99759d4216ff6957e7db2e692fa213f521cbd90d983619873",
     "payload/data/default/mnemon.db": "b165be6d3a904b0cdb9f3dd3b0cde0a3a8cb5e2a971fe21a2790c0d9d441be16"
   }

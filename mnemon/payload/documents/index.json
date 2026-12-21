@@ -76,7 +76,7 @@
       ],
       "createdAt": "2026-12-18T19:08:05.365Z",
       "updatedAt": "2026-12-18T19:08:05.365Z",
-      "lastAccessedAt": "2026-12-19T07:04:26.017Z",
+      "lastAccessedAt": "2026-12-21T18:00:00.430Z",
       "revision": 1,
       "contentHash": "868e669d527c1357f758233d50c3fcd4ffe9246bc3e2c09bba5f4db3d02bb049",
       "sizeBytes": 4135,
@@ -95,7 +95,7 @@
       ],
       "createdAt": "2026-12-18T20:44:08.038Z",
       "updatedAt": "2026-12-18T20:44:08.038Z",
-      "lastAccessedAt": "2026-12-19T16:45:59.452Z",
+      "lastAccessedAt": "2026-12-21T18:00:00.430Z",
       "revision": 1,
       "contentHash": "e164775e648c05bf87707b9caeec36642aedc6c0f4f702ea1d66c8d68a9b15bc",
       "sizeBytes": 2422,
@@ -114,7 +114,7 @@
       ],
       "createdAt": "2026-12-18T22:46:59.903Z",
       "updatedAt": "2026-12-18T22:46:59.903Z",
-      "lastAccessedAt": "2026-12-19T16:45:59.452Z",
+      "lastAccessedAt": "2026-12-21T18:00:00.430Z",
       "revision": 1,
       "contentHash": "d6c2249d82ec779985819398cef7d58b0ddfb698b03364e40b3208095a128827",
       "sizeBytes": 4910,
@@ -137,6 +137,25 @@
       "revision": 1,
       "contentHash": "cea0577641c8ed901d434497e1513602f88ce49ce088560fe2a14d541a0406a8",
       "sizeBytes": 3268,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5cbc2ac9-6ada-4e3b-90fc-40b1b33d5bd9",
+      "title": "30-second Arabic YouTube dubbing: verified voice-only MP4 handoff",
+      "description": "Verified workflow and evidence for producing a 30-second Arabic-dubbed MP4 with original video preserved, Gemini narration, and timeout caveat.",
+      "status": "active",
+      "filename": "30-second-arabic-youtube-dubbing-verified-voice--5cbc2ac9.md",
+      "relativePath": "documents/active/30-second-arabic-youtube-dubbing-verified-voice--5cbc2ac9.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-8b57c325-a715-491f-b1ab-aa48729e7cdf"
+      ],
+      "createdAt": "2026-12-21T18:00:50.815Z",
+      "updatedAt": "2026-12-21T18:00:50.815Z",
+      "lastAccessedAt": "2026-12-21T18:00:50.815Z",
+      "revision": 1,
+      "contentHash": "2c7bb64d22141fd9b1f639e9196c25a68722efb70d5d1176123ee8370fd97942",
+      "sizeBytes": 4446,
       "memoryBodyIds": []
     }
   ]
