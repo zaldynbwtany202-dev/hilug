@@ -76,7 +76,7 @@
       ],
       "createdAt": "2026-12-18T19:08:05.365Z",
       "updatedAt": "2026-12-18T19:08:05.365Z",
-      "lastAccessedAt": "2026-12-21T18:00:00.430Z",
+      "lastAccessedAt": "2026-12-22T14:06:42.857Z",
       "revision": 1,
       "contentHash": "868e669d527c1357f758233d50c3fcd4ffe9246bc3e2c09bba5f4db3d02bb049",
       "sizeBytes": 4135,
@@ -114,7 +114,7 @@
       ],
       "createdAt": "2026-12-18T22:46:59.903Z",
       "updatedAt": "2026-12-18T22:46:59.903Z",
-      "lastAccessedAt": "2026-12-21T18:00:00.430Z",
+      "lastAccessedAt": "2026-12-22T14:06:42.857Z",
       "revision": 1,
       "contentHash": "d6c2249d82ec779985819398cef7d58b0ddfb698b03364e40b3208095a128827",
       "sizeBytes": 4910,
@@ -152,10 +152,29 @@
       ],
       "createdAt": "2026-12-21T18:00:50.815Z",
       "updatedAt": "2026-12-21T18:00:50.815Z",
-      "lastAccessedAt": "2026-12-21T18:00:50.815Z",
+      "lastAccessedAt": "2026-12-22T14:06:42.857Z",
       "revision": 1,
       "contentHash": "2c7bb64d22141fd9b1f639e9196c25a68722efb70d5d1176123ee8370fd97942",
       "sizeBytes": 4446,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f3749521-12d1-4385-bff2-15f1994cca27",
+      "title": "Long-form Arabic multi-voice dub mix: timeline alignment and verified delivery",
+      "description": "Long-form Arabic multi-voice dub mix: observed truncation, absolute-time alignment design, and verified final media evidence.",
+      "status": "active",
+      "filename": "long-form-arabic-multi-voice-dub-mix-timeline-al-f3749521.md",
+      "relativePath": "documents/active/long-form-arabic-multi-voice-dub-mix-timeline-al-f3749521.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-c2bbee44-baef-4340-a201-48b8818fa56e"
+      ],
+      "createdAt": "2026-12-22T14:08:17.231Z",
+      "updatedAt": "2026-12-22T14:08:17.231Z",
+      "lastAccessedAt": "2026-12-22T14:08:17.231Z",
+      "revision": 1,
+      "contentHash": "f2020fc3a9a337bce1035233bf8cc5b363f93dc15777acbfb5da0997df40738f",
+      "sizeBytes": 5170,
       "memoryBodyIds": []
     }
   ]
