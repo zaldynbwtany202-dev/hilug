@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "66618b6cff7e19fe5d47e3fddb8ddf19f455aa19a3c34ebb99e6451945844005",
+    "payload/runtime/memories.json": "3f7317714d03fa2231716fc1da49b239db95a5c17172c062bbbda8b7a85037fd",
     "payload/runtime/USER.md": "2291f05a30f7d327906e78fb40e000ecdf59af4fe89cc4788d7b67fec52f4bad",
-    "payload/runtime/MEMORY.md": "d2df039864885dc8b43068cf32e2b5d6e6bbe2d013b606311ac000f614968aff",
-    "payload/documents/index.json": "7ac98adb2a6c9274fc4064ce595f2ad8a322b733494784ab4bc6758801ef62c7",
+    "payload/runtime/MEMORY.md": "b3e194056a69517d0930cbf79080ba1832561e0d59bfd4e49b404ee0ea917459",
+    "payload/documents/index.json": "09c2e28112aca29b1c9b8be5821ac475425215f7068723f4cfb192e08047c378",
     "payload/documents/active/arabic-rtl-bookstore-demo-static-storefront-buil-389e027f.md": "a34e0e3a0dc8af6a91e21e4c57211154c97394517381b3938d11a9e4962d3bb6",
     "payload/documents/active/dsh-kimicode-swarm-on-dsh-0-2-2-rc-5-compatibili-084516a8.md": "635b9dbc96670e39fafa43f3c88e195632a18ab2427af74ed577bc9c6a687832",
     "payload/documents/active/videostudio-mcp-servers-in-dsh-json-import-proce-4914c8d5.md": "4ebd9e42ed577c657e5e2666dad509955ecd6e64dbe9c488481ac7c17cf9018a",
@@ -14,6 +14,7 @@
     "payload/documents/active/videostudio-local-mp4-inspection-video-probe-vid-72ac4b9e.md": "8c4bdfba421b6339a8ea54c8d40e47bc4310c0f96c9d3eaf82e3e535f4a1d443",
     "payload/documents/active/30-second-arabic-youtube-dubbing-verified-voice--5cbc2ac9.md": "317a36deccbd2b55e86c8c0101dcf4c440c797c6b8d1d18913541101a9bc297e",
     "payload/documents/active/long-form-arabic-multi-voice-dub-mix-timeline-al-f3749521.md": "c59d35da06baeae71d0031d39c2712605b0aab1556fa3e70c8d0b3e33e05898e",
+    "payload/documents/active/ai-studio-apps-dubbing-attempts-and-the-professi-eed63f21.md": "4029d2f3fdc684ea83d4a077ed9a562f82b7e0ec2c020d77d20274054feae145",
     "payload/data/.dsh-memory-bodies.json": "b9aea3eb2cdff3b99759d4216ff6957e7db2e692fa213f521cbd90d983619873",
     "payload/data/default/mnemon.db": "b165be6d3a904b0cdb9f3dd3b0cde0a3a8cb5e2a971fe21a2790c0d9d441be16"
   }
