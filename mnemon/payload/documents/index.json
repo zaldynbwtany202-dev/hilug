@@ -243,6 +243,31 @@
       "contentHash": "985cf1f49aed78836de5bbc4bb6ca05939db505c58a86df6cfe730d4873ad2e3",
       "sizeBytes": 3788,
       "memoryBodyIds": []
+    },
+    {
+      "id": "0fbca03d-4fef-4581-acb9-7f54234db9a6",
+      "title": "دماغ التصميم v1 — نظام ذكاء تصميمي عربي ونتائج تحليل مرجع 527 صورة",
+      "description": "Delivered Arabic design-intelligence prompt package \"دماغ التصميم v1\": file map, reference-image evidence (527 images), core rules, usage and reported test.",
+      "status": "active",
+      "filename": "v1-527-0fbca03d.md",
+      "relativePath": "documents/active/v1-527-0fbca03d.md",
+      "sourcePaths": [
+        "دماغ_التصميم_v1/00_ابدأ_هنا.md",
+        "دماغ_التصميم_v1/01_العقل_الكامل.md",
+        "دماغ_التصميم_v1/03_تحليل_المرجع_527.md",
+        "دماغ_التصميم_v1/07_تشخيص_التجارب_السابقة.md",
+        "_build/stats.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-19fa6ded-3c0f-452e-9ebf-718c06b05f7d"
+      ],
+      "createdAt": "2026-12-24T17:59:06.446Z",
+      "updatedAt": "2026-12-24T17:59:06.446Z",
+      "lastAccessedAt": "2026-12-24T17:59:06.446Z",
+      "revision": 1,
+      "contentHash": "2c60210a733fbe73d2f17911d49de721377a037a25052bff605d413a9386d419",
+      "sizeBytes": 5968,
+      "memoryBodyIds": []
     }
   ]
 }
