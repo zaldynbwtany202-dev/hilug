@@ -263,7 +263,7 @@
       ],
       "createdAt": "2026-12-24T17:59:06.446Z",
       "updatedAt": "2026-12-24T17:59:06.446Z",
-      "lastAccessedAt": "2026-12-24T18:52:30.052Z",
+      "lastAccessedAt": "2026-12-24T22:26:01.574Z",
       "revision": 1,
       "contentHash": "2c60210a733fbe73d2f17911d49de721377a037a25052bff605d413a9386d419",
       "sizeBytes": 5968,
@@ -285,7 +285,7 @@
       ],
       "createdAt": "2026-12-24T18:53:17.230Z",
       "updatedAt": "2026-12-24T18:53:17.230Z",
-      "lastAccessedAt": "2026-12-24T18:53:17.230Z",
+      "lastAccessedAt": "2026-12-24T22:26:01.574Z",
       "revision": 1,
       "contentHash": "733cd7c69a43e216fd1280d2e6e5b89d2fe04780f6ee0e52d6bb00ce8ccdf1b0",
       "sizeBytes": 3801,
@@ -308,6 +308,52 @@
       "revision": 1,
       "contentHash": "89843a29c62abb5983cdf9f10f69f0a2d07db87c7534cebe817de7f0d2b7c72f",
       "sizeBytes": 5736,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5bfcd7bb-a459-4bb1-b7c0-81be88065ecc",
+      "title": "اختبار «العقل 2.0»: برومبت تقييم نظام التصميم ومعايير القبول",
+      "description": "برومبت جاهز ومعايير قبول لاختبار النظام الموحّد «العقل 2.0» على موضوع تصميمي جديد، مع اختبار التحليل المرافق.",
+      "status": "active",
+      "filename": "2-0-5bfcd7bb.md",
+      "relativePath": "documents/active/2-0-5bfcd7bb.md",
+      "sourcePaths": [
+        "دماغ_التصميم_v2/01_العقل_2.0_النظام_النهائي.md",
+        "التحليل_المعمق/00_قالب_التحليل_المعمق.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-bef1669e-4a05-449f-afda-cd5081cf1831"
+      ],
+      "createdAt": "2026-12-24T21:48:55.131Z",
+      "updatedAt": "2026-12-24T21:48:55.131Z",
+      "lastAccessedAt": "2026-12-24T22:26:01.574Z",
+      "revision": 1,
+      "contentHash": "30410b10c464e11f9c0b0e3a16416da4baa52b0d5b76096dd303f0d51a4e3ba5",
+      "sizeBytes": 4923,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fc30c531-4640-46e8-a716-cf207b89c28a",
+      "title": "فلسفة التصميم المتشربة — خلاصة مرجعية لمشروع «العقل»",
+      "description": "خلاصة فلسفة التصميم المتشربة من المرجع البصري للمستخدم: الفكرة المركزية، الوصايا العشر، اللهجات الست، المرفوضات، ومسارات ملفات الفلسفة والوحدة المكثفة.",
+      "status": "active",
+      "filename": "document-fc30c531.md",
+      "relativePath": "documents/active/document-fc30c531.md",
+      "sourcePaths": [
+        "فلسفة_التصميم/01_فلسفة_التصميم_المتشربة.md",
+        "فلسفة_التصميم/02_قراءات_بصرية_لنماذج_مرجعية.md",
+        "دماغ_التصميم_v2/04_فلسفة_التصميم_المدمجة.md",
+        "فلسفة_التصميم/00_اقرأ_أولًا.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-37292445-a918-452f-b0a4-dd79d4a0d47c"
+      ],
+      "createdAt": "2026-12-24T22:26:39.532Z",
+      "updatedAt": "2026-12-24T22:26:39.532Z",
+      "lastAccessedAt": "2026-12-24T22:26:39.532Z",
+      "revision": 1,
+      "contentHash": "58431317753385b9f4105d9b0bf3b56dda37918a553e4abe9783865024d383ed",
+      "sizeBytes": 6537,
       "memoryBodyIds": []
     }
   ]
