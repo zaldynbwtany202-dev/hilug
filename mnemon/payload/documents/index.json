@@ -263,10 +263,32 @@
       ],
       "createdAt": "2026-12-24T17:59:06.446Z",
       "updatedAt": "2026-12-24T17:59:06.446Z",
-      "lastAccessedAt": "2026-12-24T17:59:06.446Z",
+      "lastAccessedAt": "2026-12-24T18:52:30.052Z",
       "revision": 1,
       "contentHash": "2c60210a733fbe73d2f17911d49de721377a037a25052bff605d413a9386d419",
       "sizeBytes": 5968,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8f1b512e-4dd1-415b-9284-976998943fd8",
+      "title": "التحليل المعمّق للصور المرجعية — منهجية v3.0",
+      "description": "منهجية v3.0 للتحليل المعمّق للصور المرجعية: القياسات الفعلية، قالب البطاقة ذي 17 كتلة، مسارات الإخراج، وحدود الاكتمال. مرتبطة بوثيقة دماغ التصميم v1.",
+      "status": "active",
+      "filename": "v3-0-8f1b512e.md",
+      "relativePath": "documents/active/v3-0-8f1b512e.md",
+      "sourcePaths": [
+        "التحليل_المعمق/00_قالب_التحليل_المعمق.md",
+        "التحليل_المعمق/نموذج_بطاقة_B01-001.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-ef014d81-bf1b-42f5-9114-d7fc7b040682"
+      ],
+      "createdAt": "2026-12-24T18:53:17.230Z",
+      "updatedAt": "2026-12-24T18:53:17.230Z",
+      "lastAccessedAt": "2026-12-24T18:53:17.230Z",
+      "revision": 1,
+      "contentHash": "733cd7c69a43e216fd1280d2e6e5b89d2fe04780f6ee0e52d6bb00ce8ccdf1b0",
+      "sizeBytes": 3801,
       "memoryBodyIds": []
     }
   ]
