@@ -114,7 +114,7 @@
       ],
       "createdAt": "2026-12-18T22:46:59.903Z",
       "updatedAt": "2026-12-18T22:46:59.903Z",
-      "lastAccessedAt": "2026-12-23T17:26:18.871Z",
+      "lastAccessedAt": "2026-12-24T21:09:58.104Z",
       "revision": 1,
       "contentHash": "d6c2249d82ec779985819398cef7d58b0ddfb698b03364e40b3208095a128827",
       "sizeBytes": 4910,
@@ -152,7 +152,7 @@
       ],
       "createdAt": "2026-12-21T18:00:50.815Z",
       "updatedAt": "2026-12-21T18:00:50.815Z",
-      "lastAccessedAt": "2026-12-24T09:02:04.771Z",
+      "lastAccessedAt": "2026-12-24T21:09:58.104Z",
       "revision": 1,
       "contentHash": "2c7bb64d22141fd9b1f639e9196c25a68722efb70d5d1176123ee8370fd97942",
       "sizeBytes": 4446,
@@ -171,7 +171,7 @@
       ],
       "createdAt": "2026-12-22T14:08:17.231Z",
       "updatedAt": "2026-12-22T14:08:17.231Z",
-      "lastAccessedAt": "2026-12-24T09:02:04.771Z",
+      "lastAccessedAt": "2026-12-24T21:09:58.104Z",
       "revision": 1,
       "contentHash": "f2020fc3a9a337bce1035233bf8cc5b363f93dc15777acbfb5da0997df40738f",
       "sizeBytes": 5170,
@@ -190,7 +190,7 @@
       ],
       "createdAt": "2026-12-23T17:26:51.872Z",
       "updatedAt": "2026-12-23T17:26:51.872Z",
-      "lastAccessedAt": "2026-12-24T09:02:04.771Z",
+      "lastAccessedAt": "2026-12-24T21:09:58.104Z",
       "revision": 1,
       "contentHash": "c0f06dd7d16ca398b7f48dc46b9ded7bda7d0c4b90c1d207bda4f35ceca53816",
       "sizeBytes": 3400,
@@ -289,6 +289,25 @@
       "revision": 1,
       "contentHash": "733cd7c69a43e216fd1280d2e6e5b89d2fe04780f6ee0e52d6bb00ce8ccdf1b0",
       "sizeBytes": 3801,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cc27597d-1ac9-44bb-bc4f-9bf3a2d12f1b",
+      "title": "Long-form Arabic single-narrator dub: natural-timing rebuild and warm cinematic remaster",
+      "description": "Reusable natural-timing Arabic single-narrator dub rebuild: warm cinematic voice chain, bed ducking, mastering settings, and verified output evidence.",
+      "status": "active",
+      "filename": "long-form-arabic-single-narrator-dub-natural-tim-cc27597d.md",
+      "relativePath": "documents/active/long-form-arabic-single-narrator-dub-natural-tim-cc27597d.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-f81dd2aa-6db6-45fe-9619-ce6af6039c1c"
+      ],
+      "createdAt": "2026-12-24T21:10:42.703Z",
+      "updatedAt": "2026-12-24T21:10:42.703Z",
+      "lastAccessedAt": "2026-12-24T21:10:42.703Z",
+      "revision": 1,
+      "contentHash": "89843a29c62abb5983cdf9f10f69f0a2d07db87c7534cebe817de7f0d2b7c72f",
+      "sizeBytes": 5736,
       "memoryBodyIds": []
     }
   ]
