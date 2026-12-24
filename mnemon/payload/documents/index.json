@@ -57,7 +57,7 @@
       ],
       "createdAt": "2026-12-13T18:16:44.331Z",
       "updatedAt": "2026-12-13T18:16:44.331Z",
-      "lastAccessedAt": "2026-12-19T16:45:59.452Z",
+      "lastAccessedAt": "2026-12-24T12:30:30.576Z",
       "revision": 1,
       "contentHash": "b03856ccf074509994a8be170a402a4e8fe54f9866e5ea1bbd7e0c6735b7f23d",
       "sizeBytes": 4721,
@@ -194,6 +194,29 @@
       "revision": 1,
       "contentHash": "c0f06dd7d16ca398b7f48dc46b9ded7bda7d0c4b90c1d207bda4f35ceca53816",
       "sizeBytes": 3400,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5e17b1bc-83ad-47b7-902f-91d6d2b5b349",
+      "title": "Scene Forge: configuration, ChatGPT session troubleshooting, and Pillow GIF assembly",
+      "description": "Scene Forge image-generation paths and behavior, stale ChatGPT-session troubleshooting, and local Pillow GIF assembly using the bundled Python runtime.",
+      "status": "active",
+      "filename": "scene-forge-configuration-chatgpt-session-troubl-5e17b1bc.md",
+      "relativePath": "documents/active/scene-forge-configuration-chatgpt-session-troubl-5e17b1bc.md",
+      "sourcePaths": [
+        "make_gif.py",
+        "scene-forge.config.json",
+        "scenes.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-ebb2ec62-0b0e-4ce8-b0c2-aa31713cbf95"
+      ],
+      "createdAt": "2026-12-24T12:30:59.499Z",
+      "updatedAt": "2026-12-24T12:30:59.499Z",
+      "lastAccessedAt": "2026-12-24T12:30:59.499Z",
+      "revision": 1,
+      "contentHash": "3ae12dcd0f278343a4e24c6bd038bab04b153180304222af1baa7edb4eb61e5e",
+      "sizeBytes": 3779,
       "memoryBodyIds": []
     }
   ]
