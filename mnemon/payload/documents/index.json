@@ -57,7 +57,7 @@
       ],
       "createdAt": "2026-12-13T18:16:44.331Z",
       "updatedAt": "2026-12-13T18:16:44.331Z",
-      "lastAccessedAt": "2026-12-24T12:30:30.576Z",
+      "lastAccessedAt": "2026-12-24T12:42:23.688Z",
       "revision": 1,
       "contentHash": "b03856ccf074509994a8be170a402a4e8fe54f9866e5ea1bbd7e0c6735b7f23d",
       "sizeBytes": 4721,
@@ -76,7 +76,7 @@
       ],
       "createdAt": "2026-12-18T19:08:05.365Z",
       "updatedAt": "2026-12-18T19:08:05.365Z",
-      "lastAccessedAt": "2026-12-23T17:26:18.871Z",
+      "lastAccessedAt": "2026-12-24T12:42:23.688Z",
       "revision": 1,
       "contentHash": "868e669d527c1357f758233d50c3fcd4ffe9246bc3e2c09bba5f4db3d02bb049",
       "sizeBytes": 4135,
@@ -213,10 +213,35 @@
       ],
       "createdAt": "2026-12-24T12:30:59.499Z",
       "updatedAt": "2026-12-24T12:30:59.499Z",
-      "lastAccessedAt": "2026-12-24T12:30:59.499Z",
+      "lastAccessedAt": "2026-12-24T14:25:31.452Z",
       "revision": 1,
       "contentHash": "3ae12dcd0f278343a4e24c6bd038bab04b153180304222af1baa7edb4eb61e5e",
       "sizeBytes": 3779,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a1cecda4-82a8-4892-aa1f-9ed2f7f939cb",
+      "title": "ChatGPT native animated GIF extraction via Chrome CDP",
+      "description": "Correction to Scene Forge GIF assumptions: extract ChatGPT's native animated GIF from rendered blob via CDP, with evidence and working file paths.",
+      "status": "active",
+      "filename": "chatgpt-native-animated-gif-extraction-via-chrom-a1cecda4.md",
+      "relativePath": "documents/active/chatgpt-native-animated-gif-extraction-via-chrom-a1cecda4.md",
+      "sourcePaths": [
+        "cdp.mjs",
+        "expr.js",
+        "extract_gif.mjs",
+        "output/chatgpt-cat-yarn.gif",
+        "output/cats-slideshow.gif"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-bf5b0624-bad2-4ae6-b838-18fd4bb6e357"
+      ],
+      "createdAt": "2026-12-24T12:42:57.142Z",
+      "updatedAt": "2026-12-24T12:42:57.142Z",
+      "lastAccessedAt": "2026-12-24T14:25:31.452Z",
+      "revision": 1,
+      "contentHash": "985cf1f49aed78836de5bbc4bb6ca05939db505c58a86df6cfe730d4873ad2e3",
+      "sizeBytes": 3788,
       "memoryBodyIds": []
     }
   ]
