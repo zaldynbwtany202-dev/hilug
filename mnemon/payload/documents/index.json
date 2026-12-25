@@ -213,7 +213,7 @@
       ],
       "createdAt": "2026-12-24T12:30:59.499Z",
       "updatedAt": "2026-12-24T12:30:59.499Z",
-      "lastAccessedAt": "2026-12-24T14:25:31.452Z",
+      "lastAccessedAt": "2026-12-25T18:01:28.004Z",
       "revision": 1,
       "contentHash": "3ae12dcd0f278343a4e24c6bd038bab04b153180304222af1baa7edb4eb61e5e",
       "sizeBytes": 3779,
@@ -238,7 +238,7 @@
       ],
       "createdAt": "2026-12-24T12:42:57.142Z",
       "updatedAt": "2026-12-24T12:42:57.142Z",
-      "lastAccessedAt": "2026-12-24T14:25:31.452Z",
+      "lastAccessedAt": "2026-12-25T18:01:28.004Z",
       "revision": 1,
       "contentHash": "985cf1f49aed78836de5bbc4bb6ca05939db505c58a86df6cfe730d4873ad2e3",
       "sizeBytes": 3788,
@@ -263,7 +263,7 @@
       ],
       "createdAt": "2026-12-24T17:59:06.446Z",
       "updatedAt": "2026-12-24T17:59:06.446Z",
-      "lastAccessedAt": "2026-12-25T11:27:45.697Z",
+      "lastAccessedAt": "2026-12-25T17:14:06.581Z",
       "revision": 1,
       "contentHash": "2c60210a733fbe73d2f17911d49de721377a037a25052bff605d413a9386d419",
       "sizeBytes": 5968,
@@ -285,7 +285,7 @@
       ],
       "createdAt": "2026-12-24T18:53:17.230Z",
       "updatedAt": "2026-12-24T18:53:17.230Z",
-      "lastAccessedAt": "2026-12-25T11:27:45.697Z",
+      "lastAccessedAt": "2026-12-25T17:14:06.581Z",
       "revision": 1,
       "contentHash": "733cd7c69a43e216fd1280d2e6e5b89d2fe04780f6ee0e52d6bb00ce8ccdf1b0",
       "sizeBytes": 3801,
@@ -326,7 +326,7 @@
       ],
       "createdAt": "2026-12-24T21:48:55.131Z",
       "updatedAt": "2026-12-24T21:48:55.131Z",
-      "lastAccessedAt": "2026-12-24T23:34:02.296Z",
+      "lastAccessedAt": "2026-12-25T17:14:06.581Z",
       "revision": 1,
       "contentHash": "30410b10c464e11f9c0b0e3a16416da4baa52b0d5b76096dd303f0d51a4e3ba5",
       "sizeBytes": 4923,
@@ -399,10 +399,57 @@
       ],
       "createdAt": "2026-12-24T23:35:46.473Z",
       "updatedAt": "2026-12-24T23:35:46.473Z",
-      "lastAccessedAt": "2026-12-24T23:35:46.473Z",
+      "lastAccessedAt": "2026-12-25T17:14:06.581Z",
       "revision": 1,
       "contentHash": "0bec7c81a755dbe81bf09bfb033bf340938f6aa3db0f20c073b5564eb8e4cefd",
       "sizeBytes": 6652,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "27db945d-e7bd-47ba-a749-46289c26b1ee",
+      "title": "عقل الغلاف الموحد v1 — حزمة System Prompt لأغلفة الكتب والمجلات وبوسترات الأفلام",
+      "description": "توثيق حزمة عقل_الغلاف_الموحد_v1 المسلّمة: مساراتها، مكوناتها، قرارات دمج الدساتير المتفرقة، وحدود التحقق.",
+      "status": "active",
+      "filename": "v1-system-prompt-27db945d.md",
+      "relativePath": "documents/active/v1-system-prompt-27db945d.md",
+      "sourcePaths": [
+        "عقل_الغلاف_الموحد_v1/00_MASTER_BRAIN_SYSTEM_PROMPT.md",
+        "عقل_الغلاف_الموحد_v1/01_دليل_الاستخدام_السريع.md",
+        "عقل_الغلاف_الموحد_v1/02_مثال_معياري.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-5f39b5e2-0544-4b0a-8458-580bb57f03d8"
+      ],
+      "createdAt": "2026-12-25T17:14:19.395Z",
+      "updatedAt": "2026-12-25T17:14:19.395Z",
+      "lastAccessedAt": "2026-12-25T17:14:19.395Z",
+      "revision": 1,
+      "contentHash": "c3504da25bdbf7a3aa33e912f7f28cbb27917584bcdbac6002bec7740ee3722b",
+      "sizeBytes": 6083,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "82bca87f-a762-4209-8992-c43f0c6b03d0",
+      "title": "Thumbnail design workflow: external ChatGPT vision critic and reference-clan grounding",
+      "description": "Reusable closed-loop thumbnail workflow using contact sheets, ChatGPT vision critique over CDP, Scene Forge reference-guided generation, and measured Arabic typography overlays.",
+      "status": "active",
+      "filename": "thumbnail-design-workflow-external-chatgpt-visio-82bca87f.md",
+      "relativePath": "documents/active/thumbnail-design-workflow-external-chatgpt-visio-82bca87f.md",
+      "sourcePaths": [
+        "ثامبنيل_قوة_التركيز/vision_critic.js",
+        "ثامبنيل_قوة_التركيز/vision_audit/ask_chatgpt_vision.js",
+        "ثامبنيل_قوة_التركيز/دروس_المحرك_الثامبنيلي_v2.md",
+        "ثامبنيل_قوة_التركيز/scenes_v3.json"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c477ab0f-5358-4086-8ba3-ee338d9a0e36"
+      ],
+      "createdAt": "2026-12-25T18:01:39.167Z",
+      "updatedAt": "2026-12-25T18:01:39.167Z",
+      "lastAccessedAt": "2026-12-25T18:01:39.167Z",
+      "revision": 1,
+      "contentHash": "bdf2fa1145ecb1595de740d59bfa2e70bd45147ed931fe7aecd626fbb9d8a2b7",
+      "sizeBytes": 4765,
       "memoryBodyIds": []
     }
   ]
