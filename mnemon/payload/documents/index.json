@@ -263,7 +263,7 @@
       ],
       "createdAt": "2026-12-24T17:59:06.446Z",
       "updatedAt": "2026-12-24T17:59:06.446Z",
-      "lastAccessedAt": "2026-12-25T17:14:06.581Z",
+      "lastAccessedAt": "2026-12-26T09:37:51.719Z",
       "revision": 1,
       "contentHash": "2c60210a733fbe73d2f17911d49de721377a037a25052bff605d413a9386d419",
       "sizeBytes": 5968,
@@ -285,7 +285,7 @@
       ],
       "createdAt": "2026-12-24T18:53:17.230Z",
       "updatedAt": "2026-12-24T18:53:17.230Z",
-      "lastAccessedAt": "2026-12-25T17:14:06.581Z",
+      "lastAccessedAt": "2026-12-26T09:37:51.719Z",
       "revision": 1,
       "contentHash": "733cd7c69a43e216fd1280d2e6e5b89d2fe04780f6ee0e52d6bb00ce8ccdf1b0",
       "sizeBytes": 3801,
@@ -373,7 +373,7 @@
       ],
       "createdAt": "2026-12-24T22:52:33.507Z",
       "updatedAt": "2026-12-24T22:52:33.507Z",
-      "lastAccessedAt": "2026-12-25T11:27:45.697Z",
+      "lastAccessedAt": "2026-12-26T09:37:51.719Z",
       "revision": 1,
       "contentHash": "2d315d6b61e252389ea7f64ff24b3cff40695c9bd13c409954a1dd40a5d0f934",
       "sizeBytes": 4840,
@@ -399,7 +399,7 @@
       ],
       "createdAt": "2026-12-24T23:35:46.473Z",
       "updatedAt": "2026-12-24T23:35:46.473Z",
-      "lastAccessedAt": "2026-12-25T22:11:20.329Z",
+      "lastAccessedAt": "2026-12-26T09:37:51.719Z",
       "revision": 1,
       "contentHash": "0bec7c81a755dbe81bf09bfb033bf340938f6aa3db0f20c073b5564eb8e4cefd",
       "sizeBytes": 6652,
@@ -450,6 +450,28 @@
       "revision": 1,
       "contentHash": "bdf2fa1145ecb1595de740d59bfa2e70bd45147ed931fe7aecd626fbb9d8a2b7",
       "sizeBytes": 4765,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2e3ffc05-fb2b-4212-8017-866da1e8e115",
+      "title": "أتمتة تحليل ChatGPT للصور المرجعية — إصلاح الإدراج واستخراج الرد",
+      "description": "تشخيص وإصلاح فشلين في سكربت الدفعات chatgpt_batch.js: نافذة Chrome المخفية تمنع إرفاق الصورة، والمستخرج يحفظ فقرة Writing بدل التحليل. يتضمن قواعد سلامة المخرجات وحدود التشغيل، وهو مسار منفصل عن مكتبة الـ528 بطاقة المكتملة.",
+      "status": "active",
+      "filename": "chatgpt-2e3ffc05.md",
+      "relativePath": "documents/active/chatgpt-2e3ffc05.md",
+      "sourcePaths": [
+        "العقل الداخلي للتصميم/chatgpt_batch.js",
+        "العقل الداخلي للتصميم/بيانات/004_photo_10_2026-01-31_07-17-15.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-ab299f58-546c-4c88-887b-3a0a1d398222"
+      ],
+      "createdAt": "2026-12-26T09:38:15.081Z",
+      "updatedAt": "2026-12-26T09:38:15.081Z",
+      "lastAccessedAt": "2026-12-26T09:38:15.081Z",
+      "revision": 1,
+      "contentHash": "f752fccbb6adb05ae6660bb424fdfb3a1b210adfe7a997a124f43742108e4b00",
+      "sizeBytes": 7122,
       "memoryBodyIds": []
     }
   ]
