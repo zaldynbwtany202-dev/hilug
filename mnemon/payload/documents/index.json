@@ -263,7 +263,7 @@
       ],
       "createdAt": "2026-12-24T17:59:06.446Z",
       "updatedAt": "2026-12-24T17:59:06.446Z",
-      "lastAccessedAt": "2026-12-26T09:37:51.719Z",
+      "lastAccessedAt": "2026-12-26T21:40:55.090Z",
       "revision": 1,
       "contentHash": "2c60210a733fbe73d2f17911d49de721377a037a25052bff605d413a9386d419",
       "sizeBytes": 5968,
@@ -285,7 +285,7 @@
       ],
       "createdAt": "2026-12-24T18:53:17.230Z",
       "updatedAt": "2026-12-24T18:53:17.230Z",
-      "lastAccessedAt": "2026-12-26T09:37:51.719Z",
+      "lastAccessedAt": "2026-12-26T21:40:55.090Z",
       "revision": 1,
       "contentHash": "733cd7c69a43e216fd1280d2e6e5b89d2fe04780f6ee0e52d6bb00ce8ccdf1b0",
       "sizeBytes": 3801,
@@ -326,7 +326,7 @@
       ],
       "createdAt": "2026-12-24T21:48:55.131Z",
       "updatedAt": "2026-12-24T21:48:55.131Z",
-      "lastAccessedAt": "2026-12-25T22:11:20.329Z",
+      "lastAccessedAt": "2026-12-26T21:40:55.090Z",
       "revision": 1,
       "contentHash": "30410b10c464e11f9c0b0e3a16416da4baa52b0d5b76096dd303f0d51a4e3ba5",
       "sizeBytes": 4923,
@@ -350,7 +350,7 @@
       ],
       "createdAt": "2026-12-24T22:26:39.532Z",
       "updatedAt": "2026-12-24T22:26:39.532Z",
-      "lastAccessedAt": "2026-12-25T22:11:20.329Z",
+      "lastAccessedAt": "2026-12-26T21:40:55.090Z",
       "revision": 1,
       "contentHash": "58431317753385b9f4105d9b0bf3b56dda37918a553e4abe9783865024d383ed",
       "sizeBytes": 6537,
@@ -521,6 +521,29 @@
       "revision": 1,
       "contentHash": "06f3607019132efa7e52e55c957fb7021bfb118d3fbe6afb1a2b1f41803aba20",
       "sizeBytes": 5693,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3a4d9cbc-5f75-4633-8fc9-e6b490eb1bb1",
+      "title": "«العقل» الموحّد v1 — المخرجات المختبَرة وحدود الجاهزية",
+      "description": "سجل مرجعي لنسخة العقل الموحّد v1 واختباريها الفعليين (غلاف «وزن الضوء» وبوستر «أبو ذباب وسعد العشيرة») وما لم يكتمل بعد؛ يكمّل وثائق دماغ التصميم السابقة ولا يستبدلها.",
+      "status": "active",
+      "filename": "v1-3a4d9cbc.md",
+      "relativePath": "documents/active/v1-3a4d9cbc.md",
+      "sourcePaths": [
+        "عقل_الغلاف_الموحد_v1/00_MASTER_BRAIN_SYSTEM_PROMPT.md",
+        "تجربة_الدماغ/وصفة_غلاف_وزن_الضوء.md",
+        "تجربة_الدماغ/وصفة_بوستر_أبو_ذباب_وسعد_العشيرة.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-227e82a5-3148-4e35-9778-b44c104e2ce6"
+      ],
+      "createdAt": "2026-12-26T21:41:17.247Z",
+      "updatedAt": "2026-12-26T21:41:17.247Z",
+      "lastAccessedAt": "2026-12-26T21:41:17.247Z",
+      "revision": 1,
+      "contentHash": "515fe62bf5149504c27794624001b2b1c4e42fa3f4f7abbd6ee6088f1b0d7549",
+      "sizeBytes": 6738,
       "memoryBodyIds": []
     }
   ]
