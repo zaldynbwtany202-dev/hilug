@@ -213,7 +213,7 @@
       ],
       "createdAt": "2026-12-24T12:30:59.499Z",
       "updatedAt": "2026-12-24T12:30:59.499Z",
-      "lastAccessedAt": "2026-12-26T11:58:00.786Z",
+      "lastAccessedAt": "2026-12-27T22:57:10.440Z",
       "revision": 1,
       "contentHash": "3ae12dcd0f278343a4e24c6bd038bab04b153180304222af1baa7edb4eb61e5e",
       "sizeBytes": 3779,
@@ -468,7 +468,7 @@
       ],
       "createdAt": "2026-12-26T09:38:15.081Z",
       "updatedAt": "2026-12-26T09:38:15.081Z",
-      "lastAccessedAt": "2026-12-27T20:34:58.934Z",
+      "lastAccessedAt": "2026-12-27T22:57:10.440Z",
       "revision": 1,
       "contentHash": "f752fccbb6adb05ae6660bb424fdfb3a1b210adfe7a997a124f43742108e4b00",
       "sizeBytes": 7122,
@@ -492,7 +492,7 @@
       ],
       "createdAt": "2026-12-26T19:28:32.092Z",
       "updatedAt": "2026-12-26T19:28:32.092Z",
-      "lastAccessedAt": "2026-12-26T20:38:54.628Z",
+      "lastAccessedAt": "2026-12-27T22:57:10.440Z",
       "revision": 1,
       "contentHash": "d64406c4c3d0cf8fdba89c9b000f2e9f576402cd94245ad42651d2bccd2f6d72",
       "sizeBytes": 5058,
@@ -517,7 +517,7 @@
       ],
       "createdAt": "2026-12-26T20:39:10.425Z",
       "updatedAt": "2026-12-26T20:39:10.425Z",
-      "lastAccessedAt": "2026-12-26T20:39:10.425Z",
+      "lastAccessedAt": "2026-12-27T22:57:10.440Z",
       "revision": 1,
       "contentHash": "06f3607019132efa7e52e55c957fb7021bfb118d3fbe6afb1a2b1f41803aba20",
       "sizeBytes": 5693,
@@ -544,6 +544,29 @@
       "revision": 1,
       "contentHash": "515fe62bf5149504c27794624001b2b1c4e42fa3f4f7abbd6ee6088f1b0d7549",
       "sizeBytes": 6738,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "eaa58f82-a37f-4b75-a162-217ed590dc9d",
+      "title": "chatgpt_auth_batch.js: فشل قائمة الرفع ونجاح جلسة نظيفة لكل صورة",
+      "description": "تشخيص فشل رفع الصور في chatgpt_auth_batch.js: aria-expanded لا يكفي، والدليل على نجاح ملف التعريف النظيف، بلا تكرار للوثائق السابقة.",
+      "status": "active",
+      "filename": "chatgpt-auth-batch-js-eaa58f82.md",
+      "relativePath": "documents/active/chatgpt-auth-batch-js-eaa58f82.md",
+      "sourcePaths": [
+        "العقل الداخلي للتصميم/chatgpt_auth_batch.js",
+        "العقل الداخلي للتصميم/chatgpt_batch.js",
+        "العقل الداخلي للتصميم/probe_attach2.js"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-90c30d8b-0364-457f-a3d0-c54e0d35ade9"
+      ],
+      "createdAt": "2026-12-27T22:58:33.971Z",
+      "updatedAt": "2026-12-27T22:58:33.971Z",
+      "lastAccessedAt": "2026-12-27T22:58:33.971Z",
+      "revision": 1,
+      "contentHash": "536360a8c40e7fa12062786e51bb04bb20c9fee7b34807e1db05194c946e4970",
+      "sizeBytes": 4262,
       "memoryBodyIds": []
     }
   ]
