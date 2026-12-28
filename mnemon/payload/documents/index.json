@@ -468,7 +468,7 @@
       ],
       "createdAt": "2026-12-26T09:38:15.081Z",
       "updatedAt": "2026-12-26T09:38:15.081Z",
-      "lastAccessedAt": "2026-12-27T22:57:10.440Z",
+      "lastAccessedAt": "2026-12-28T17:23:13.061Z",
       "revision": 1,
       "contentHash": "f752fccbb6adb05ae6660bb424fdfb3a1b210adfe7a997a124f43742108e4b00",
       "sizeBytes": 7122,
@@ -492,7 +492,7 @@
       ],
       "createdAt": "2026-12-26T19:28:32.092Z",
       "updatedAt": "2026-12-26T19:28:32.092Z",
-      "lastAccessedAt": "2026-12-27T22:57:10.440Z",
+      "lastAccessedAt": "2026-12-28T17:23:13.061Z",
       "revision": 1,
       "contentHash": "d64406c4c3d0cf8fdba89c9b000f2e9f576402cd94245ad42651d2bccd2f6d72",
       "sizeBytes": 5058,
@@ -517,7 +517,7 @@
       ],
       "createdAt": "2026-12-26T20:39:10.425Z",
       "updatedAt": "2026-12-26T20:39:10.425Z",
-      "lastAccessedAt": "2026-12-27T22:57:10.440Z",
+      "lastAccessedAt": "2026-12-28T17:23:13.061Z",
       "revision": 1,
       "contentHash": "06f3607019132efa7e52e55c957fb7021bfb118d3fbe6afb1a2b1f41803aba20",
       "sizeBytes": 5693,
@@ -563,10 +563,35 @@
       ],
       "createdAt": "2026-12-27T22:58:33.971Z",
       "updatedAt": "2026-12-27T22:58:33.971Z",
-      "lastAccessedAt": "2026-12-27T22:58:33.971Z",
+      "lastAccessedAt": "2026-12-28T17:23:13.061Z",
       "revision": 1,
       "contentHash": "536360a8c40e7fa12062786e51bb04bb20c9fee7b34807e1db05194c946e4970",
       "sizeBytes": 4262,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f450dd89-245b-4f81-b21b-3877f6e014b3",
+      "title": "دفعات ChatGPT وفق تقرير «العقل» v3.0: مطابقة البرومبت والتحقق والتشغيل الكامل",
+      "description": "مكمّل لتشخيصات chatgpt_batch.js: نقل الدفعات إلى مخرجات v3.0 الكاملة (15 قسمًا)، تحديث مدقّق العناوين والطلب الخارجي، وأدلة النجاح وحدود التشغيل.",
+      "status": "active",
+      "filename": "chatgpt-v3-0-f450dd89.md",
+      "relativePath": "documents/active/chatgpt-v3-0-f450dd89.md",
+      "sourcePaths": [
+        "العقل الداخلي للتصميم/prompt_full_v3.txt",
+        "العقل الداخلي للتصميم/chatgpt_batch.js",
+        "العقل الداخلي للتصميم/manifest.json",
+        "العقل الداخلي للتصميم/chatgpt_batch.log",
+        "العقل الداخلي للتصميم/بيانات/165_photo_30_2026-04-17_13-52-12.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-9f1b3fff-e984-4f62-b8d7-c6c5b5275e0d"
+      ],
+      "createdAt": "2026-12-28T17:24:10.791Z",
+      "updatedAt": "2026-12-28T17:24:10.791Z",
+      "lastAccessedAt": "2026-12-28T17:24:10.791Z",
+      "revision": 1,
+      "contentHash": "61fcc1c43ca521d322b2fa0a5e4bd34b0e434a5f1b009bbc4a8caadd71b53343",
+      "sizeBytes": 6179,
       "memoryBodyIds": []
     }
   ]
