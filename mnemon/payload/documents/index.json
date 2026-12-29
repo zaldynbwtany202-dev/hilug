@@ -213,7 +213,7 @@
       ],
       "createdAt": "2026-12-24T12:30:59.499Z",
       "updatedAt": "2026-12-24T12:30:59.499Z",
-      "lastAccessedAt": "2026-12-27T22:57:10.440Z",
+      "lastAccessedAt": "2026-12-29T14:40:09.626Z",
       "revision": 1,
       "contentHash": "3ae12dcd0f278343a4e24c6bd038bab04b153180304222af1baa7edb4eb61e5e",
       "sizeBytes": 3779,
@@ -468,7 +468,7 @@
       ],
       "createdAt": "2026-12-26T09:38:15.081Z",
       "updatedAt": "2026-12-26T09:38:15.081Z",
-      "lastAccessedAt": "2026-12-29T00:00:07.244Z",
+      "lastAccessedAt": "2026-12-29T14:40:09.626Z",
       "revision": 1,
       "contentHash": "f752fccbb6adb05ae6660bb424fdfb3a1b210adfe7a997a124f43742108e4b00",
       "sizeBytes": 7122,
@@ -588,7 +588,7 @@
       ],
       "createdAt": "2026-12-28T17:24:10.791Z",
       "updatedAt": "2026-12-28T17:24:10.791Z",
-      "lastAccessedAt": "2026-12-28T21:52:43.968Z",
+      "lastAccessedAt": "2026-12-29T14:40:09.626Z",
       "revision": 1,
       "contentHash": "61fcc1c43ca521d322b2fa0a5e4bd34b0e434a5f1b009bbc4a8caadd71b53343",
       "sizeBytes": 6179,
@@ -637,10 +637,36 @@
       ],
       "createdAt": "2026-12-29T13:54:14.621Z",
       "updatedAt": "2026-12-29T13:54:14.621Z",
-      "lastAccessedAt": "2026-12-29T13:54:14.621Z",
+      "lastAccessedAt": "2026-12-29T14:40:09.626Z",
       "revision": 1,
       "contentHash": "06d31771df2f5fce2e229e23eeef64cceeafb7727e077af6def7dbc21ddd765c",
       "sizeBytes": 5427,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "71a61c29-5a02-4359-9bc9-822896ff332d",
+      "title": "اختبار «العقل» v6.1 أعمى أمام الأساس واختبار v7 — النتائج ودروس الإرفاق في ChatGPT",
+      "description": "نتائج أول اختبار توليدي وتقييم أعمى فعلي لـ«العقل» v6.1 مقابل برومبت أساسي واختبار v7 للأقلام، مع الحل المُثبت لإرفاق الصور عبر CDP عند فشل attachViaChooser.",
+      "status": "active",
+      "filename": "v6-1-v7-chatgpt-71a61c29.md",
+      "relativePath": "documents/active/v6-1-v7-chatgpt-71a61c29.md",
+      "sourcePaths": [
+        "اختبار_النظام_2026-12-29/00_تقرير_اختبار_النظام.md",
+        "اختبار_النظام_2026-12-29/run_audit_v7.js",
+        "اختبار_النظام_2026-12-29/audit_v7_direct.js",
+        "اختبار_النظام_2026-12-29/A_v61_final.png",
+        "اختبار_النظام_2026-12-29/B_baseline_final.png",
+        "اختبار_النظام_2026-12-29/raw/scene-03-prisoner-jailer-v7.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-b4bf1303-c54d-45c7-84dc-c5d5b256b3b4"
+      ],
+      "createdAt": "2026-12-29T14:40:26.249Z",
+      "updatedAt": "2026-12-29T14:40:26.249Z",
+      "lastAccessedAt": "2026-12-29T14:40:26.249Z",
+      "revision": 1,
+      "contentHash": "87ccf11c3cb712ff549f8306b2904fb95ee24bc77c65edd4d00a603160a35303",
+      "sizeBytes": 7360,
       "memoryBodyIds": []
     }
   ]
