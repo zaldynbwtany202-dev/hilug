@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "43697bf66c3eb5cab70015ac891f725ed1346054c59bbb7b9b3cb8f10aada3a0",
     "payload/runtime/USER.md": "d44c3292b292303ca198fdb5b8415c99c6ce451fd93701c1f60c3ae54b8c6fe8",
     "payload/runtime/MEMORY.md": "0c4ada73c9673683efb623fa97793de727f4da1e21d51abc2e5de650ad2db8a7",
-    "payload/documents/index.json": "cded6ec5ea9fa7cd630fd4d9afd8951d045b4f0b4e55e66addca1a4d15da19fd",
+    "payload/documents/index.json": "d3e69fb1407cee4bd3470d2ade880e2b95160182774a75a177cfb15ff1a1b230",
     "payload/documents/active/arabic-rtl-bookstore-demo-static-storefront-buil-389e027f.md": "a34e0e3a0dc8af6a91e21e4c57211154c97394517381b3938d11a9e4962d3bb6",
     "payload/documents/active/dsh-kimicode-swarm-on-dsh-0-2-2-rc-5-compatibili-084516a8.md": "635b9dbc96670e39fafa43f3c88e195632a18ab2427af74ed577bc9c6a687832",
     "payload/documents/active/videostudio-mcp-servers-in-dsh-json-import-proce-4914c8d5.md": "4ebd9e42ed577c657e5e2666dad509955ecd6e64dbe9c488481ac7c17cf9018a",
@@ -33,6 +33,7 @@
     "payload/documents/active/chatgpt-auth-batch-js-eaa58f82.md": "8a3f2c512396fc0fa1c36ac754e2e615f05c79369c62a9b28f5bebfb60bdf91a",
     "payload/documents/active/chatgpt-v3-0-f450dd89.md": "d30f3bfdd1ea2fcc14233c4685cd6b202fb15249a20b86c67525b6e2c9f3e8f0",
     "payload/documents/active/v4-0-16f64f90.md": "3e14e55b3d88e961264a3185774f8f28429981c72c51237de5e617dc61918192",
+    "payload/documents/active/v5-v6-1-v7-v8-08c1dada.md": "d78e77fd21d099c43f92ef14a4dd56b19f675cb34b71efd0d2387ab0f6be635d",
     "payload/data/.dsh-memory-bodies.json": "b9aea3eb2cdff3b99759d4216ff6957e7db2e692fa213f521cbd90d983619873",
     "payload/data/default/mnemon.db": "a90aad7e9f3a8c9f888a74a6885f8f2fd78cf07fe855e66bbe6f879e77be7cd8"
   }

@@ -263,7 +263,7 @@
       ],
       "createdAt": "2026-12-24T17:59:06.446Z",
       "updatedAt": "2026-12-24T17:59:06.446Z",
-      "lastAccessedAt": "2026-12-29T00:00:07.244Z",
+      "lastAccessedAt": "2026-12-29T13:53:48.578Z",
       "revision": 1,
       "contentHash": "2c60210a733fbe73d2f17911d49de721377a037a25052bff605d413a9386d419",
       "sizeBytes": 5968,
@@ -326,7 +326,7 @@
       ],
       "createdAt": "2026-12-24T21:48:55.131Z",
       "updatedAt": "2026-12-24T21:48:55.131Z",
-      "lastAccessedAt": "2026-12-26T21:40:55.090Z",
+      "lastAccessedAt": "2026-12-29T13:53:48.578Z",
       "revision": 1,
       "contentHash": "30410b10c464e11f9c0b0e3a16416da4baa52b0d5b76096dd303f0d51a4e3ba5",
       "sizeBytes": 4923,
@@ -350,7 +350,7 @@
       ],
       "createdAt": "2026-12-24T22:26:39.532Z",
       "updatedAt": "2026-12-24T22:26:39.532Z",
-      "lastAccessedAt": "2026-12-28T22:29:11.412Z",
+      "lastAccessedAt": "2026-12-29T13:53:48.578Z",
       "revision": 1,
       "contentHash": "58431317753385b9f4105d9b0bf3b56dda37918a553e4abe9783865024d383ed",
       "sizeBytes": 6537,
@@ -540,7 +540,7 @@
       ],
       "createdAt": "2026-12-26T21:41:17.247Z",
       "updatedAt": "2026-12-26T21:41:17.247Z",
-      "lastAccessedAt": "2026-12-29T00:00:07.244Z",
+      "lastAccessedAt": "2026-12-29T13:53:48.578Z",
       "revision": 1,
       "contentHash": "515fe62bf5149504c27794624001b2b1c4e42fa3f4f7abbd6ee6088f1b0d7549",
       "sizeBytes": 6738,
@@ -617,6 +617,30 @@
       "revision": 1,
       "contentHash": "4c7844ebaa75ea4dd4ce8a59af3d8c6e3f6a2182e7c7ab6170aacd27b539417c",
       "sizeBytes": 9230,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "08c1dada-b28d-4d91-a138-888bd7e3e29e",
+      "title": "تدقيق «العقل» — تشخيص التشظي بين v5 وv6.1 وv7 ومدخل v8",
+      "description": "خلاصة تدقيق مجلد العقل 2026-12-29: الأعداد الموثقة، تشخيص تشظي v5/v6.1/v7، الدروس والخطوة المقترحة v8.",
+      "status": "active",
+      "filename": "v5-v6-1-v7-v8-08c1dada.md",
+      "relativePath": "documents/active/v5-v6-1-v7-v8-08c1dada.md",
+      "sourcePaths": [
+        "تحليل_شامل_لمجلد_العقل_2026-12-29.md",
+        "العقل_v5/00_العقل_الموحد_v5.md",
+        "العقل_v6/10_محرك_المعمار_التوليدي_v6.1.md",
+        "العقل_v7/00_العقل_البصري_v7.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-01e3a3f2-3be3-44a0-b903-8ee809d86138"
+      ],
+      "createdAt": "2026-12-29T13:54:14.621Z",
+      "updatedAt": "2026-12-29T13:54:14.621Z",
+      "lastAccessedAt": "2026-12-29T13:54:14.621Z",
+      "revision": 1,
+      "contentHash": "06d31771df2f5fce2e229e23eeef64cceeafb7727e077af6def7dbc21ddd765c",
+      "sizeBytes": 5427,
       "memoryBodyIds": []
     }
   ]
