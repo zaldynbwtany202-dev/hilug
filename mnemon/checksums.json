@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "43697bf66c3eb5cab70015ac891f725ed1346054c59bbb7b9b3cb8f10aada3a0",
     "payload/runtime/USER.md": "d44c3292b292303ca198fdb5b8415c99c6ce451fd93701c1f60c3ae54b8c6fe8",
     "payload/runtime/MEMORY.md": "0c4ada73c9673683efb623fa97793de727f4da1e21d51abc2e5de650ad2db8a7",
-    "payload/documents/index.json": "978474ba70bf3482eac460682fd15c177a47e5e1e40432fcc6d40dc5a28f8adb",
+    "payload/documents/index.json": "ccb2f5b78d47a7a7906c8ad21b61c52f9f74f9180b310ab72c0f37c83b838da9",
     "payload/documents/active/arabic-rtl-bookstore-demo-static-storefront-buil-389e027f.md": "a34e0e3a0dc8af6a91e21e4c57211154c97394517381b3938d11a9e4962d3bb6",
     "payload/documents/active/dsh-kimicode-swarm-on-dsh-0-2-2-rc-5-compatibili-084516a8.md": "635b9dbc96670e39fafa43f3c88e195632a18ab2427af74ed577bc9c6a687832",
     "payload/documents/active/videostudio-mcp-servers-in-dsh-json-import-proce-4914c8d5.md": "4ebd9e42ed577c657e5e2666dad509955ecd6e64dbe9c488481ac7c17cf9018a",
@@ -37,6 +37,7 @@
     "payload/documents/active/v6-1-v7-chatgpt-71a61c29.md": "ebd3d413155938e2239a34bf85a15fbc5dd886e2eb703543963d05c709d7bc90",
     "payload/documents/active/504-527-direct-28-direct-29-16dbd598.md": "cf4c43e0897da488efe87fbf24819e3940486c2453027bf3b8874debcd88c156",
     "payload/documents/active/scene-forge-3bd29017.md": "b3996191ce523c9b3d4f2c224bc4816ab6d98307c391c9de299e633e7ba01a59",
+    "payload/documents/active/mind-typeset-c7e771d5.md": "e5c44a234f6bb3f6ff837e8259198550726e250714f956358df45d6521c1fafb",
     "payload/data/.dsh-memory-bodies.json": "b9aea3eb2cdff3b99759d4216ff6957e7db2e692fa213f521cbd90d983619873",
     "payload/data/default/mnemon.db": "151ddc0127f0afda57ad1303a1597943bc5a97b1a779cfb9476f0f61ce10b738"
   }

@@ -326,7 +326,7 @@
       ],
       "createdAt": "2026-12-24T21:48:55.131Z",
       "updatedAt": "2026-12-24T21:48:55.131Z",
-      "lastAccessedAt": "2026-12-31T03:19:24.589Z",
+      "lastAccessedAt": "2026-12-31T09:58:16.266Z",
       "revision": 1,
       "contentHash": "30410b10c464e11f9c0b0e3a16416da4baa52b0d5b76096dd303f0d51a4e3ba5",
       "sizeBytes": 4923,
@@ -350,7 +350,7 @@
       ],
       "createdAt": "2026-12-24T22:26:39.532Z",
       "updatedAt": "2026-12-24T22:26:39.532Z",
-      "lastAccessedAt": "2026-12-31T03:19:24.589Z",
+      "lastAccessedAt": "2026-12-31T09:58:16.266Z",
       "revision": 1,
       "contentHash": "58431317753385b9f4105d9b0bf3b56dda37918a553e4abe9783865024d383ed",
       "sizeBytes": 6537,
@@ -663,7 +663,7 @@
       ],
       "createdAt": "2026-12-29T14:40:26.249Z",
       "updatedAt": "2026-12-29T14:40:26.249Z",
-      "lastAccessedAt": "2026-12-31T09:28:06.354Z",
+      "lastAccessedAt": "2026-12-31T09:58:16.266Z",
       "revision": 1,
       "contentHash": "87ccf11c3cb712ff549f8306b2904fb95ee24bc77c65edd4d00a603160a35303",
       "sizeBytes": 7360,
@@ -713,10 +713,36 @@
       ],
       "createdAt": "2026-12-31T09:28:26.066Z",
       "updatedAt": "2026-12-31T09:28:26.066Z",
-      "lastAccessedAt": "2026-12-31T09:28:26.066Z",
+      "lastAccessedAt": "2026-12-31T09:58:16.266Z",
       "revision": 1,
       "contentHash": "838cf1e605f01e6e319e392322dc28060c277669151648206422c0bc81583891",
       "sizeBytes": 5322,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c7e771d5-3eb6-478e-8111-189270744994",
+      "title": "اختبار «العقل» عبر موضوعات متباينة — نتائج mind_typeset وحدودها",
+      "description": "توثيق تنفيذ اختبار تركيب النص العربي التكيفي على صور متعددة، مع المقاييس المسجلة والإخفاقات التي لم تُحسم بصريًا.",
+      "status": "active",
+      "filename": "mind-typeset-c7e771d5.md",
+      "relativePath": "documents/active/mind-typeset-c7e771d5.md",
+      "sourcePaths": [
+        "تجربة_العقل/mind_typeset.py",
+        "تجربة_العقل/output/m01_clock.png",
+        "تجربة_العقل/output/m11_voice-hate.png",
+        "تجربة_العقل/output/m12_ai-coder.png",
+        "تجربة_العقل/output/m13_city-vanished.png",
+        "تجربة_العقل/output/m23_phone.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-bbfcd48f-815a-4221-b60a-4544cfaba14a"
+      ],
+      "createdAt": "2026-12-31T09:58:30.569Z",
+      "updatedAt": "2026-12-31T09:58:30.569Z",
+      "lastAccessedAt": "2026-12-31T09:58:30.569Z",
+      "revision": 1,
+      "contentHash": "d7566d26801110c522a1b94fc444af45d284c28b19b654b4e25034f828a57519",
+      "sizeBytes": 5773,
       "memoryBodyIds": []
     }
   ]
