@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "payload/runtime/memories.json": "e32b313a19e13197253635cfc2ab318c0e3c1dc9c1e3b568f770c2d3a1a9d250",
+    "payload/runtime/memories.json": "5d9e440de4b7c22a4e58c7b7de848c8f4dd286d1d6045d61b09e500631c346bf",
     "payload/runtime/USER.md": "d44c3292b292303ca198fdb5b8415c99c6ce451fd93701c1f60c3ae54b8c6fe8",
-    "payload/runtime/MEMORY.md": "2d4b7c0a2345d0dcb254a63232eac676a79ebc1211b5c2304041a2b3c3f116f4",
-    "payload/documents/index.json": "c36c02d6097957bf5960b2c56bb72d1ec4958583d198d319d42a99d47f6f28a6",
+    "payload/runtime/MEMORY.md": "d04e9014b222ba86a6fc354cc3e34ea5d825cde1af4a18a381fd738c6e9e49a1",
+    "payload/documents/index.json": "98b40df0d0b7bca3d34bb0ae0c8e08b6262f6c308b86c92a3c0127b295f12f7d",
     "payload/documents/active/arabic-rtl-bookstore-demo-static-storefront-buil-389e027f.md": "a34e0e3a0dc8af6a91e21e4c57211154c97394517381b3938d11a9e4962d3bb6",
     "payload/documents/active/dsh-kimicode-swarm-on-dsh-0-2-2-rc-5-compatibili-084516a8.md": "635b9dbc96670e39fafa43f3c88e195632a18ab2427af74ed577bc9c6a687832",
     "payload/documents/active/videostudio-mcp-servers-in-dsh-json-import-proce-4914c8d5.md": "4ebd9e42ed577c657e5e2666dad509955ecd6e64dbe9c488481ac7c17cf9018a",
