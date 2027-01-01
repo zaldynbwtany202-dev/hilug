@@ -4,7 +4,7 @@
     "payload/runtime/memories.json": "e32b313a19e13197253635cfc2ab318c0e3c1dc9c1e3b568f770c2d3a1a9d250",
     "payload/runtime/USER.md": "d44c3292b292303ca198fdb5b8415c99c6ce451fd93701c1f60c3ae54b8c6fe8",
     "payload/runtime/MEMORY.md": "2d4b7c0a2345d0dcb254a63232eac676a79ebc1211b5c2304041a2b3c3f116f4",
-    "payload/documents/index.json": "c1c3923aa5c305e7257b1f926c7c9bd62b5f0b18006f40c96da4b4b8d7e56f0a",
+    "payload/documents/index.json": "9193d92e129be1a7a756c655cdf8dd0571b00b29087ec65da3e605bed9ac2294",
     "payload/documents/active/arabic-rtl-bookstore-demo-static-storefront-buil-389e027f.md": "a34e0e3a0dc8af6a91e21e4c57211154c97394517381b3938d11a9e4962d3bb6",
     "payload/documents/active/dsh-kimicode-swarm-on-dsh-0-2-2-rc-5-compatibili-084516a8.md": "635b9dbc96670e39fafa43f3c88e195632a18ab2427af74ed577bc9c6a687832",
     "payload/documents/active/videostudio-mcp-servers-in-dsh-json-import-proce-4914c8d5.md": "4ebd9e42ed577c657e5e2666dad509955ecd6e64dbe9c488481ac7c17cf9018a",
@@ -47,6 +47,7 @@
     "payload/documents/active/procedural-css-art-skill-verified-workflow-and-r-458a52a4.md": "1175a39a730257232b0e167d054579e8ec21abd0e5d6f05fc87a9f112757462b",
     "payload/documents/active/procedural-css-mouse-portrait-generator-and-veri-a81e9b89.md": "8799b40c26500d43efd53a99c73d9fb2d3714afe576b5aa1284889b242ded3f3",
     "payload/documents/active/photorealistic-css-mouse-via-photo-tracing-artif-8b73462e.md": "d0aff6d9c22f0db2bd650692d9cbfbbc7f99d17494b948a55a2cd088b73c6db4",
+    "payload/documents/active/dub-handoff-yt-dub-yjfsyizgxfw-egyptian-dialect--e5019370.md": "ddcbf98882fecee6314760363f73cb1a53782313dbd4e1950a0e8cf49d21cb49",
     "payload/data/.dsh-memory-bodies.json": "b9aea3eb2cdff3b99759d4216ff6957e7db2e692fa213f521cbd90d983619873",
     "payload/data/default/mnemon.db": "2ee759bbba8c511463dff368c3c9f4d1d827300420ae936f372ab9dd2eaaf89a"
   }

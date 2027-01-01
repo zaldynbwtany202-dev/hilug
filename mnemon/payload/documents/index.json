@@ -190,7 +190,7 @@
       ],
       "createdAt": "2026-12-23T17:26:51.872Z",
       "updatedAt": "2026-12-23T17:26:51.872Z",
-      "lastAccessedAt": "2027-01-01T19:17:28.773Z",
+      "lastAccessedAt": "2027-01-01T20:41:04.985Z",
       "revision": 1,
       "contentHash": "c0f06dd7d16ca398b7f48dc46b9ded7bda7d0c4b90c1d207bda4f35ceca53816",
       "sizeBytes": 3400,
@@ -304,7 +304,7 @@
       ],
       "createdAt": "2026-12-24T21:10:42.703Z",
       "updatedAt": "2026-12-24T21:10:42.703Z",
-      "lastAccessedAt": "2027-01-01T19:17:28.773Z",
+      "lastAccessedAt": "2027-01-01T20:41:04.985Z",
       "revision": 1,
       "contentHash": "89843a29c62abb5983cdf9f10f69f0a2d07db87c7534cebe817de7f0d2b7c72f",
       "sizeBytes": 5736,
@@ -944,6 +944,29 @@
       "revision": 1,
       "contentHash": "bd8aacdfe50d5559caa0aa0930882b1a5371d8273f06f8d98a23829e97350187",
       "sizeBytes": 4149,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e5019370-1ecd-47b4-a087-75e18e0afb7f",
+      "title": "Dub handoff: yt-dub-yJfsYizgxfw — Egyptian dialect, voice Iapetus (K), 9/29 lines, quota retry",
+      "description": "Handoff state for the Egyptian dub of yJfsYizgxfw: Iapetus voice chosen, 9/29 lines done, quota-blocked, CDP batch technique and mix pitfalls.",
+      "status": "active",
+      "filename": "dub-handoff-yt-dub-yjfsyizgxfw-egyptian-dialect--e5019370.md",
+      "relativePath": "documents/active/dub-handoff-yt-dub-yjfsyizgxfw-egyptian-dialect--e5019370.md",
+      "sourcePaths": [
+        "projects/yt-dub-yJfsYizgxfw/script/audition_egy.mjs",
+        "projects/yt-dub-yJfsYizgxfw/script/chat_batch.mjs",
+        "projects/yt-dub-yJfsYizgxfw/logs/auditions.jsonl"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-0de6c1c5-03b8-44d4-b797-526cb9544254"
+      ],
+      "createdAt": "2027-01-01T20:41:43.764Z",
+      "updatedAt": "2027-01-01T20:41:43.764Z",
+      "lastAccessedAt": "2027-01-01T20:41:43.764Z",
+      "revision": 1,
+      "contentHash": "f32164b7c90372c8e158a0703ea188bc1d6c7fd23f82c9c383741ee15bd37c32",
+      "sizeBytes": 4007,
       "memoryBodyIds": []
     }
   ]
