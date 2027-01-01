@@ -38,7 +38,7 @@
       ],
       "createdAt": "2026-12-13T00:43:34.072Z",
       "updatedAt": "2026-12-13T00:43:34.072Z",
-      "lastAccessedAt": "2026-12-26T20:38:54.628Z",
+      "lastAccessedAt": "2027-01-01T11:21:13.653Z",
       "revision": 1,
       "contentHash": "502c8173039401fe25d0730e8137ccaa52579e073cf8d168bbd22f6d3f0fabd6",
       "sizeBytes": 6370,
@@ -76,7 +76,7 @@
       ],
       "createdAt": "2026-12-18T19:08:05.365Z",
       "updatedAt": "2026-12-18T19:08:05.365Z",
-      "lastAccessedAt": "2026-12-26T19:28:13.967Z",
+      "lastAccessedAt": "2027-01-01T11:21:13.653Z",
       "revision": 1,
       "contentHash": "868e669d527c1357f758233d50c3fcd4ffe9246bc3e2c09bba5f4db3d02bb049",
       "sizeBytes": 4135,
@@ -213,7 +213,7 @@
       ],
       "createdAt": "2026-12-24T12:30:59.499Z",
       "updatedAt": "2026-12-24T12:30:59.499Z",
-      "lastAccessedAt": "2026-12-29T14:40:09.626Z",
+      "lastAccessedAt": "2027-01-01T11:21:13.653Z",
       "revision": 1,
       "contentHash": "3ae12dcd0f278343a4e24c6bd038bab04b153180304222af1baa7edb4eb61e5e",
       "sizeBytes": 3779,
@@ -446,7 +446,7 @@
       ],
       "createdAt": "2026-12-25T18:01:39.167Z",
       "updatedAt": "2026-12-25T18:01:39.167Z",
-      "lastAccessedAt": "2027-01-01T11:02:20.486Z",
+      "lastAccessedAt": "2027-01-01T11:21:13.653Z",
       "revision": 1,
       "contentHash": "bdf2fa1145ecb1595de740d59bfa2e70bd45147ed931fe7aecd626fbb9d8a2b7",
       "sizeBytes": 4765,
@@ -787,6 +787,48 @@
       "revision": 1,
       "contentHash": "b179adc3cee89ba434d636f144ca34374818d47fa9de27bff6273f359def4217",
       "sizeBytes": 2982,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a11c455a-2faa-47ac-8af8-01c167a22c84",
+      "title": "ChatGPT farm OTP recovery (zemail srcdoc) and Scene Forge reference-image run notes",
+      "description": "Workaround for zemail OTP extraction failure via iframe.srcdoc and OpenAI about-you gate during account provisioning, plus verified Scene Forge reference-image (refs) generation and PowerShell Tee-Object false-exit-code caveat.",
+      "status": "active",
+      "filename": "chatgpt-farm-otp-recovery-zemail-srcdoc-and-scen-a11c455a.md",
+      "relativePath": "documents/active/chatgpt-farm-otp-recovery-zemail-srcdoc-and-scen-a11c455a.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-8bcb1c3d-e6bc-4f91-92a5-3edb627e5103"
+      ],
+      "createdAt": "2027-01-01T11:21:26.606Z",
+      "updatedAt": "2027-01-01T11:21:26.606Z",
+      "lastAccessedAt": "2027-01-01T11:21:26.606Z",
+      "revision": 1,
+      "contentHash": "b356538508ceab46298acbd26c6352286d3f3bf05a5ff3ec084cb76e00f1c7de",
+      "sizeBytes": 4204,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a353ab62-75c3-42e3-99b1-a466f5fd4ed9",
+      "title": "العقل النهائي v9.0 — الدستور الموحّد وتسليمه (2027-01-01)",
+      "description": "توثيق تسليم العقل النهائي",
+      "status": "active",
+      "filename": "v9-0-2027-01-01-a353ab62.md",
+      "relativePath": "documents/active/v9-0-2027-01-01-a353ab62.md",
+      "sourcePaths": [
+        "العقل_النهائي/00_العقل_النهائي_v9_الطبعة_الموحدة.md",
+        "العقل_النهائي/01_دليل_الاستخدام_السريع.md",
+        "العقل_v8/00_اقرأ_أولًا_الفهرس_الكانوني.md"
+      ],
+      "sessionIds": [
+        "session-a98b05d6-9755-45da-9169-d68bb409b4a1"
+      ],
+      "createdAt": "2027-01-01T11:43:13.131Z",
+      "updatedAt": "2027-01-01T11:43:13.131Z",
+      "lastAccessedAt": "2027-01-01T11:43:13.131Z",
+      "revision": 1,
+      "contentHash": "229ff2c480da6a39e2ce555d07ac04eda85565c59afc0fb2e09fc88911a278d9",
+      "sizeBytes": 5700,
       "memoryBodyIds": []
     }
   ]
