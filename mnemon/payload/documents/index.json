@@ -19,7 +19,7 @@
       ],
       "createdAt": "2026-12-12T01:30:26.546Z",
       "updatedAt": "2026-12-12T01:30:26.546Z",
-      "lastAccessedAt": "2027-01-01T14:11:39.322Z",
+      "lastAccessedAt": "2027-01-01T14:31:12.659Z",
       "revision": 1,
       "contentHash": "9e467823c195453594cd2616dfcb149ad8f6cab00f44711d634ff526a02ff000",
       "sizeBytes": 2807,
@@ -762,7 +762,7 @@
       ],
       "createdAt": "2026-12-31T11:41:56.056Z",
       "updatedAt": "2026-12-31T11:41:56.056Z",
-      "lastAccessedAt": "2027-01-01T12:54:34.674Z",
+      "lastAccessedAt": "2027-01-01T14:26:09.499Z",
       "revision": 1,
       "contentHash": "19168d97bad50a5d0863b5c4fd8f290bfba25aecf50c10f33c35ad30c49740c0",
       "sizeBytes": 3822,
@@ -895,10 +895,55 @@
       ],
       "createdAt": "2027-01-01T14:11:58.302Z",
       "updatedAt": "2027-01-01T14:11:58.302Z",
-      "lastAccessedAt": "2027-01-01T14:11:58.302Z",
+      "lastAccessedAt": "2027-01-01T14:31:12.659Z",
       "revision": 1,
       "contentHash": "323e5b8fd12f79d171d59732d1e4716d7e09f2c5fa4e5468737487fc5d561f94",
       "sizeBytes": 3893,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a81e9b89-747d-4ee6-9b7b-390522fdeb55",
+      "title": "Procedural CSS mouse portrait: generator and verification handoff",
+      "description": "Handoff for the from-scratch procedural CSS mouse generator, its verified output, and anchor-plus-shadow pixel accounting.",
+      "status": "active",
+      "filename": "procedural-css-mouse-portrait-generator-and-veri-a81e9b89.md",
+      "relativePath": "documents/active/procedural-css-mouse-portrait-generator-and-veri-a81e9b89.md",
+      "sourcePaths": [
+        "output/procedural-css-art/mouse-portrait/draw_mouse.py"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-4ec6a06b-c588-46fa-8bca-4c81dfeea456"
+      ],
+      "createdAt": "2027-01-01T14:26:20.264Z",
+      "updatedAt": "2027-01-01T14:26:20.264Z",
+      "lastAccessedAt": "2027-01-01T14:31:12.659Z",
+      "revision": 1,
+      "contentHash": "3840bd8ed94fa05e86f392e27e5fb92aecb12c9867e0a473cad7db619d9fad4b",
+      "sizeBytes": 3261,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8b73462e-a3de-4bca-8fc3-f0ab2028b7b8",
+      "title": "Photorealistic CSS mouse via photo tracing: artifacts and provenance boundary",
+      "description": "Photorealistic CSS mouse variant made by tracing a locally generated photo; artifacts, verification and the disclosure boundary versus from-scratch procedural drawing.",
+      "status": "active",
+      "filename": "photorealistic-css-mouse-via-photo-tracing-artif-8b73462e.md",
+      "relativePath": "documents/active/photorealistic-css-mouse-via-photo-tracing-artif-8b73462e.md",
+      "sourcePaths": [
+        "output/procedural-css-art/mouse-portrait/mouse-photo-css.html",
+        "output/procedural-css-art/mouse-portrait/preview_mouse_photo_css.png",
+        "output/mouse-photo/output/mouse-01-realistic-house-mouse.png",
+        "output/procedural-css-art/mouse-portrait/draw_mouse.py"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-944dbb9e-3450-4a1c-a29c-3d05712d043a"
+      ],
+      "createdAt": "2027-01-01T14:31:24.867Z",
+      "updatedAt": "2027-01-01T14:31:24.867Z",
+      "lastAccessedAt": "2027-01-01T14:31:24.867Z",
+      "revision": 1,
+      "contentHash": "bd8aacdfe50d5559caa0aa0930882b1a5371d8273f06f8d98a23829e97350187",
+      "sizeBytes": 4149,
       "memoryBodyIds": []
     }
   ]
