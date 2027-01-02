@@ -326,7 +326,7 @@
       ],
       "createdAt": "2026-12-24T21:48:55.131Z",
       "updatedAt": "2026-12-24T21:48:55.131Z",
-      "lastAccessedAt": "2027-01-02T12:03:29.677Z",
+      "lastAccessedAt": "2027-01-02T13:08:21.826Z",
       "revision": 1,
       "contentHash": "30410b10c464e11f9c0b0e3a16416da4baa52b0d5b76096dd303f0d51a4e3ba5",
       "sizeBytes": 4923,
@@ -588,7 +588,7 @@
       ],
       "createdAt": "2026-12-28T17:24:10.791Z",
       "updatedAt": "2026-12-28T17:24:10.791Z",
-      "lastAccessedAt": "2027-01-01T16:47:47.899Z",
+      "lastAccessedAt": "2027-01-02T12:39:09.175Z",
       "revision": 1,
       "contentHash": "61fcc1c43ca521d322b2fa0a5e4bd34b0e434a5f1b009bbc4a8caadd71b53343",
       "sizeBytes": 6179,
@@ -637,7 +637,7 @@
       ],
       "createdAt": "2026-12-29T13:54:14.621Z",
       "updatedAt": "2026-12-29T13:54:14.621Z",
-      "lastAccessedAt": "2027-01-01T16:47:47.899Z",
+      "lastAccessedAt": "2027-01-02T13:08:21.826Z",
       "revision": 1,
       "contentHash": "06d31771df2f5fce2e229e23eeef64cceeafb7727e077af6def7dbc21ddd765c",
       "sizeBytes": 5427,
@@ -825,7 +825,7 @@
       ],
       "createdAt": "2027-01-01T11:43:13.131Z",
       "updatedAt": "2027-01-01T11:43:13.131Z",
-      "lastAccessedAt": "2027-01-02T11:18:20.750Z",
+      "lastAccessedAt": "2027-01-02T13:08:21.826Z",
       "revision": 1,
       "contentHash": "229ff2c480da6a39e2ce555d07ac04eda85565c59afc0fb2e09fc88911a278d9",
       "sizeBytes": 5700,
@@ -871,7 +871,7 @@
       ],
       "createdAt": "2027-01-01T13:33:06.718Z",
       "updatedAt": "2027-01-01T13:33:06.718Z",
-      "lastAccessedAt": "2027-01-01T16:47:47.899Z",
+      "lastAccessedAt": "2027-01-02T13:08:21.826Z",
       "revision": 1,
       "contentHash": "f9f7cc3757966bf2f759c9197f0da7ee390a315b7bbd0a8735d0010c0289682f",
       "sizeBytes": 5646,
@@ -1041,6 +1041,32 @@
       "revision": 1,
       "contentHash": "da55e55f7dfb0f59d9db514855c94fdaa78de9248f32d3f174ac521728554543",
       "sizeBytes": 4772,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8c157bba-7ef0-407c-ba62-e85124113e02",
+      "title": "الطبقة البصرية V5.0 وبنك المبادئ — التحقق والتسليم (2027-01-02)",
+      "description": "سلسلة التحليل البصري V5.0 المكتملة، بنك المبادئ ومحرك القرار، وحدود التغطية وطريقة التوسيع؛ منع تكرار دفعة v3.0 زائدة.",
+      "status": "active",
+      "filename": "v5-0-2027-01-02-8c157bba.md",
+      "relativePath": "documents/active/v5-0-2027-01-02-8c157bba.md",
+      "sourcePaths": [
+        "العقل_النهائي/00_العقل_الموحد_النهائي.md",
+        "العقل_v10/01_بنك_المبادئ_v5.md",
+        "_build/v5_batch.js",
+        "_build/v5_synth.js",
+        "_build/cg_guest_analyze.js",
+        "العقل_التصميمي/الذاكرة/brain.cjs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a4027179-1576-4154-8983-e21d6bc8ae3a"
+      ],
+      "createdAt": "2027-01-02T13:08:35.591Z",
+      "updatedAt": "2027-01-02T13:08:35.591Z",
+      "lastAccessedAt": "2027-01-02T13:08:35.591Z",
+      "revision": 1,
+      "contentHash": "072fee580cbcd7f37db89d4b6a8c53d46c55fcddf12350c7ad6b381db1f3609a",
+      "sizeBytes": 4821,
       "memoryBodyIds": []
     }
   ]
